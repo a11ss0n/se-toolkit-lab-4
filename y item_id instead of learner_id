@@ -1,0 +1,1654 @@
+[33mc756a45[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mBack-end-Testing[m[33m)[m Merge pull request #30 from inno-se-toolkit/improve-lab
+[33m444ce6a[m fix(wiki): instructions
+[33m1987a25[m fix(tasks): placeholders and links
+[33m8553c9c[m fix(tasks): links
+[33m5f890bc[m fix(tasks): move agent setup section
+[33m8a580e3[m fix(tasks): update autochecker and coding agent instructions
+[33m91f894e[m fix(tasks): section number
+[33m732b9fe[m fix(tasks): services setup - move swagger ui and pgadmin to different sections - update instructions - add swagger screenshot
+[33m19ddb8e[m fix(env): enable the learners endpoint
+[33meffff22[m feat(backend): implement learners GET and POST endpoints
+[33mf4abe31[m fix(tasks): don't make opening a terminal a separate step
+[33m8a5b881[m fix(tasks): group steps related to docker preparation
+[33m503dfe4[m fix(wiki): rename frontend-url/port placeholders to app-url/port
+[33me7c4de9[m fix(wiki): rewrite vm-autochecker and deduplicate from vm-hardening
+[33med80c97[m feat(wiki): add nix-flake page
+[33mb9b427b[m feat(wiki): add nix-devshell page
+[33mff92a97[m fix(wiki): remove project-specific part
+[33m28c79f3[m fix(wiki): improve vm page - use full name for the title - introduce VM immediately like network in computer-networks.md
+[33m9b8a0bf[m fix(wiki): apply "To…" intention pattern to terminal commands
+[33m4d27e8e[m fix(instructors): update terminal command convention to "To…" pattern
+[33ma9d3683[m feat(wiki): add toc heading
+[33m29e6538[m fix(instructors): scope section structure pattern to vs-code.md only
+[33m20b3773[m fix(instructors): update standard wiki topics list to match actual wiki
+[33ma61d158[m fix(instructors): update checklist to match "To…" intention pattern
+[33m839c03f[m fix(docs): simplify wording in the instruction for running a command in the vs code terminal
+[33m97a9627[m feat(instructors): add explain-intention-first rule for terminal commands
+[33m320bf0c[m fix(wiki): add explanations and structure examples in bash page
+[33m54196ea[m fix(wiki): restructure docker command sections with proper headings
+[33m6274f9b[m fix(wiki): apply conventions to bash page
+[33m9863194[m Merge pull request #28 from inno-se-toolkit/fix/task-docs-review
+[33mcb10649[m Merge branch 'main' into fix/task-docs-review
+[33m538d42e[m Merge pull request #29 from inno-se-toolkit/improve-lab
+[33m79d12e6[m fix(wiki): prevent lockout in vm-hardening instructions
+[33m40217b0[m fix(wiki): apply conventions to vm-hardening page
+[33m52c5a7c[m refactor(wiki): rename vm-security to vm-hardening and move to wiki root
+[33m64aa1b3[m fix(wiki): update links
+[33md787e76[m refactor(wiki): move program, process, and service definitions from linux.md to operating-system.md
+[33mbc3b62e[m fix(wiki): apply conventions to vm-security page
+[33mff309cd[m fix(instructors): disallow linking to top-level heading in a file
+[33me21ab04[m refactor(wiki): move networking definitions from linux.md to computer-networks.md
+[33m5e31110[m fix: correct model names in architecture, remove stale TODOs, fix typos in wiki
+[33ma189e38[m fix(wiki): add links
+[33me5327b9[m fix(wiki): nest localhost under hostname
+[33mb59cf3c[m fix(wiki): links and wording
+[33m3bf383b[m fix(wiki): make document title more specific
+[33me878cb3[m fix(wiki): uise "network" in the definition
+[33m7d40732[m fix(instructors): allow natural phrasing in "What is" wiki headings
+[33m2ead4db[m feat(wiki): add Wi-Fi and Wi-Fi network sections
+[33mf00057f[m fix(wiki): add missing backticks
+[33md90c46c[m fix(wiki): first show the abbreviation
+[33m8331116[m fix(wiki): use consistent wording and provide links for terms
+[33mab0f8a9[m fix(wiki): use html tag instead of markdown link for images
+[33m1e5c820[m fix(wiki): correct alert syntax in git-vscode.md
+[33m2750bfe[m fix(wiki): add missing periods and fix typo
+[33m9f4a47b[m fix(instructors): add wiki-relative paths to terminal and palette conventions
+[33m4b90d65[m fix(wiki): simplify links to local wiki files
+[33m836ff8f[m fix(wiki): relate expected outcome to the step
+[33mb48ca3d[m fix(instructors): replace plain-text section refs with markdown links
+[33md9abb08[m fix(wiki): add missing link
+[33m097e4e9[m refactor(claude): update convention paths after rename
+[33med0dc12[m refactor(instructors): update cross-references after conventions rename
+[33m9616a0d[m refactor(instructors): move conventions files
+[33m65867bb[m fix(instructors): remove old conventions file
+[33m624475f[m refactor(instructors): inline full content into conventions files
+[33maa1c3e7[m fix(tasks): optional steps order
+[33mb092c4d[m fix(tasks): section numbering
+[33m31ea766[m feat(wiki): add cross-links to other wiki pages
+[33me371983[m fix(wiki): provide ip address example and fix link
+[33m9e277f0[m fix(tasks): make vs code setup in the repo a separate step
+[33m8a48275[m fix(wiki): don't format "IP address" as inline code
+[33m64a13b6[m fix: address review findings across tasks, config, and docs
+[33m8f3d030[m Update README.md
+[33m0b9742a[m Update README.md
+[33mdfd45e6[m fix(tasks): move nix setup to optional tasks
+[33m590d944[m Update README.md
+[33m92b51ac[m fix(tasks): remove tip about devshell because devshell setup is an optional step
+[33m5a7405e[m fix(tasks): move direnv setup to the end
+[33m72bc608[m feat(github): close prs manually
+[33m4fc70a9[m Merge pull request #26 from inno-se-toolkit/fix/frontend-port-placeholder
+[33mdcd06be[m fix(docs): use <frontend-port> for frontend URLs in task-3
+[33m334dd5e[m Merge pull request #25 from inno-se-toolkit/fix/task3-caddy-deployment
+[33m1cf9077[m fix(docs): use placeholders for ports, fix branch deploy in task-3
+[33m4e34ad0[m fix(docs): correct API_BASE_URL and caddy wiki description
+[33m6595782[m fix(docs): align task-3 Caddy deployment with actual Docker setup
+[33m2fb6ef4[m feat(wiki): add copy block image
+[33m5b39df5[m feat(wiki): add remote section to Git page
+[33m4f30884[m feat(wiki): add file preview section with copy code block instructions
+[33mb395246[m feat(wiki): add upstream and origin sections to GitHub page
+[33m7a8b469[m fix(wiki): don't suggest to use the pull requests extension for creating prs
+[33m14cb807[m fix(wiki): remove unnecessary comment
+[33mb509dac[m fix(wiki): add else case
+[33m9f42b92[m Merge pull request #22 from nurlingo/fix/swagger-url-docs
+[33m3742c65[m fix: clarify VM IP address placeholder wording
+[33ma365b97[m fix(docs): add deployed VM URL for Swagger UI
+[33mb2e8cd8[m Update task-1.md
+[33m0f31085[m fix(wiki): explain terms better
+[33mc9f6bef[m fix(wiki): explain pr instructions better
+[33m5c1d38a[m Merge pull request #20 from inno-se-toolkit/fix/lab4-interactions-fk-metadata
+[33m15f279f[m fix: register FK target models for interactions table
+[33m6f8287d[m Merge pull request #18 from nurlingo/fix/task2-env-setup
+[33m4973c1d[m fix(tasks): add .env.secret setup step before running unit tests
+[33maa2ad75[m Merge pull request #17 from nurlingo/fix/revert-leaked-fork-changes
+[33mb79e035[m revert: remove leaked fork changes from PR #14
+[33m4181897[m Merge pull request #16 from nurlingo/fix/reintroduce-task2-bugs
+[33m804a2f4[m fix(tasks): reintroduce intentional bugs for Task 2
+[33m4c31108[m Merge pull request #13 from inno-se-toolkit/improve-lab
+[33m55107b5[m Merge pull request #15 from nurlingo/fix/add-post-interactions-and-fix-docs
+[33m5af942b[m fix(app): update default field name
+[33m28566a6[m fix(tasks): don't mention another section to avoid frequently updating the link
+[33mba60bcb[m fix(tasks): update section numbers
+[33m9e0fa8a[m fix(tasks): make preparing docker a separate section
+[33m0e49c1e[m fix(tasks): remove label from the top-level title
+[33m02e2c94[m feat: add POST /interactions endpoint and fix docs naming
+[33m340db3d[m feat(wiki): add section about docker commands
+[33mcb3a584[m fix(tasks): simplify docker setup instructions
+[33mda125c4[m feat(wiki): add set up docker section
+[33m2ca632b[m fix(tasks): increase section level
+[33m38827f7[m fix(wiki): exclude reboot from required steps
+[33md091679[m feat(tasks): add step to clean up docker
+[33mad9640f[m fix(docker): update postgres db name
+[33m5e61777[m fix(env): update db name
+[33mc4fc777[m Merge pull request #14 from inno-se-toolkit/fix/unit-test-conftest
+[33m7a67562[m fix: add conftest.py to set API_TOKEN for unit tests
+[33md571f60[m fix(tasks): autochecker instructions
+[33m39c6820[m Merge pull request #8 from nurlingo/task/add-frontend-2
+[33madc0c39[m chore: link front-end task to issue
+[33mc14036f[m Merge pull request #7 from nurlingo/task/backend-testing
+[33m48e1e0a[m test: add curated AI-generated unit tests
+[33m227c78f[m fix: rename timestamp to created_at in InteractionModel
+[33m92f19bc[m fix: filter interactions by item_id instead of learner_id
+[33m49f2ea7[m Merge pull request #11 from genom10/patch-3
+[33mf6c63e9[m Merge pull request #10 from genom10/patch-2
+[33m776c76b[m fix(env): improve wording
+[33md08cca3[m Merge pull request #8 from genom10/patch-1
+[33ma1af46a[m fix(tasks): improve wording
+[33mbad312d[m Merge pull request #12 from inno-se-toolkit/improve-lab
+[33m09fdb3d[m feat(vscode): add nixfmt and nil settings
+[33maf9208a[m feat(tasks): add note about vm ip address
+[33m6aa8225[m feat(wiki): init what is github section
+[33m1214735[m feat(wiki): init package manager docs
+[33ma31f6cd[m feat(wiki): init devshell section
+[33m1ebb471[m fix(wiki): format
+[33m53bd2fd[m feat(wiki): add environments docs
+[33m33a05fb[m feat(readme): add instructions on syncing with upstream
+[33m02581c1[m fix(wiki): provide example instead of a placeholder
+[33m9f1fd20[m fix(wiki) move example outside of the code block
+[33m2e4fcde[m fix(tasks): add link to wiki
+[33m4ac317e[m fix(wiki): mention how to get the ip address of the VM
+[33md801c07[m fix(tasks): simplify title
+[33m50490df[m fix(tasks): broken link
+[33m0bdb8de[m Merge pull request #3 from nurlingo/sync-upstream-bugs
+[33mefa7c53[m Merge remote-tracking branch 'upstream/main'
+[33m2614996[m fix(wiki): use repository instead of repo
+[33me629f90[m fix(wiki): broken link
+[33mcafd06d[m fix(tasks): update titles
+[33m0399275[m fix(tasks): improve title
+[33m5f216df[m fix(tasks): improve wording
+[33m272b278[m Update task-2.md to support AI use for unit test generation
+[33m04d2b5d[m fix(wiki): add missing link
+[33m405b2b1[m feat(wiki): document the directory-path placeholder
+[33mb046647[m fix(tasks): improve section title and simplify description
+[33mbb970c7[m fix(tasks): update toc
+[33m4d498ef[m fix(tasks): simplify the python setup instructions
+[33m24cedc3[m Update task-1.md to mention exposing services to 0.0.0.0
+[33md31065f[m fix(lab): allow to skip the uv installation step if direnv works
+[33mf650d65[m Update .env.docker.example to help chose correct APP_HOST_ADDRESS
+[33m1f07dc9[m feat(docs): explain how to check that the language server works
+[33m74b6d54[m describe the purpose of the (NEW) tag in the lab setup
+[33m9bd4247[m fix(wiki): use more precise condition
+[33mfbade9b[m fix(wiki): improve wording
+[33md78d03a[m fix(tasks): direct to the uv docs
+[33m8df1216[m Merge pull request #7 from inno-se-toolkit/fix/enable-interactions-default
+[33me51e10f[m Merge pull request #6 from inno-se-toolkit/fix/reintroduce-model-bug
+[33md7848ba[m Merge pull request #5 from inno-se-toolkit/fix/reintroduce-filter-bug
+[33m2f9b2a3[m feat(tasks): add note about python
+[33mb659f2d[m fix(wiki): make wording more direct
+[33m7f06895[m feat(wiki): describe direnv
+[33m57a857d[m fix(wiki): make nix-direnv setup an optional step
+[33maec91d5[m fix(config): enable interactions endpoint by default
+[33md0e4518[m fix(tasks): reintroduce model bug for Task 2 Part B
+[33m399d00c[m fix(tasks): reintroduce filter bug for Task 2 Part A
+[33m267ea5d[m fix(wiki): hook direnv right after installation
+[33ma0b3893[m feat(wiki): add step for checking that direnv has installed
+[33m45c0904[m Merge pull request #2 from nurlingo/task/add-frontend
+[33m11dac93[m feat: add description column to the front-end table
+[33ma711075[m Merge pull request #1 from nurlingo/sync-upstream-main
+[33md762f79[m feat(wiki): add checks after installing nixfmt and nil
+[33m1762227[m feat(tasks): add step for direnv setup
+[33mf0df7cf[m feat(wiki): explain how to check tool versions
+[33mdd39fd9[m feat(wiki): explain how to reload the terminal
+[33m77e4719[m fix(nix): use packages directly because packages.node = pkgs.nodejs_22 doesn't work
+[33mc0c51f5[m fix(flake): use shorter package names
+[33m07fac3a[m fix(wiki): add missing toc item
+[33m4d9c5f8[m feat(wiki): mention to install nil and nixfmt
+[33m90a6459[m feat(wiki): add direnv images
+[33m5b7e354[m feat(vscode): recommend direnv extension
+[33m0308ab0[m feat(vscode): recommend nix ide extension
+[33m97aacd2[m feat(wiki): add direnv docs
+[33m329be4f[m fix(wiki): missing link and wording
+[33m8d57823[m fix(tasks): move note
+[33m3a0c23a[m fix(wiki): improve git clone instructions
+[33m4f448b2[m fix(wiki): numbering
+[33m45fa523[m fix(wiki): make note dry
+[33mdd8450a[m fix(wiki): version
+[33m2c24b1b[m fix(wiki): wording
+[33mcea247a[m fix(flake): use follows
+[33me574e08[m feat(wiki): add nix troubleshooting
+[33mb928220[m fix(wiki): section level
+[33m5474b10[m feat(wiki): add flakes docs
+[33m20d6058[m fix(wiki): update nix docs - extend the registry section - add docs about locks - add missing "install jq" step
+[33mb3fed28[m fix(wiki): update nixpkgs revisions
+[33m6f34145[m feat(wiki): add section about browsing a repository
+[33m02261d1[m fix(wiki): extend and update nix docs
+[33m2d71b48[m feat(wiki): explain revision
+[33m7dcd586[m feat(wiki): explain commit hash
+[33m7c0ae72[m fix(tasks): set up nix in any case
+[33m79da46e[m Merge pull request #4 from inno-se-toolkit/improve-lab
+[33m5a8c616[m fix(wiki): first check that python works, update links
+[33m9933e56[m fix(wiki): improve python docs - explain what python is - provide little toc - update section headings
+[33m0a9ec7a[m fix(tasks): add step about checking the shell
+[33m43d1a32[m fix(setup): remove unused step
+[33m4e66f4b[m fix(wiki): use a simpler instruction
+[33mffe1d92[m fix(wiki): add a reusable section and use it
+[33mc7c9efa[m fix(tasks): refer to the placeholder section in wiki
+[33ma889dc7[m fix(wiki): improve formatting
+[33mac75649[m feat(wiki): reference repo name section
+[33m84d257f[m fix(tasks): renumber
+[33m3fd1dc4[m fix(tasks): refer to nix setup, not just installation
+[33mada57cb[m fix(tasks): write about configuring git in git setup
+[33mf5faf8f[m fix(tasks): move git installation after vs code setup - enable git setup instead of just git installation
+[33mc4436f4[m fix(tasks): update nix installation instructions
+[33mf6227c3[m fix(tasks): add label for the docker setup step
+[33mb07d319[m fix(tasks): typos
+[33me1cac5a[m fix(docs): structure the nix installtion instructions better
+[33ma7de3e9[m fix(wiki): typo
+[33m3d42c66[m fix(wiki): add missing steps
+[33mfc3b972[m fix(wiki): nix installation command
+[33m28730c3[m fix(tasks): update the default shell instructions
+[33m2a757af[m feat(wiki): write about nixpkgs
+[33m3751d27[m feat(wiki): add link to nixos book
+[33m60fa1dc[m fix(wiki): improve instructions
+[33m3eee4de[m fix(wiki): clarify the installtion command
+[33m7ef0494[m fix(tasks): make the title match the content
+[33m959c888[m fix(docs): improve wording
+[33m9733625[m fix(wiki): improve git configuration docs - move section about checking config outside of the configuration section - improve examples
+[33m4cf62b2[m feat(docs): write about git conventions
+[33ma2e7308[m feat(git): enforce lf on all platforms
+[33mb57cb24[m fix(tasks): typo
+[33m745f836[m feat(wiki): explain what host is
+[33m5f922c6[m fix(wiki): improve wording
+[33maa75222[m fix(wiki): don't require completing a step if completed before
+[33m9b3f75b[m fix(wiki): restructure conventional commits docs
+[33ma2ba2cf[m feat(wiki): explain git, commit, commit message
+[33m9ee94cf[m fix(tasks): update links
+[33mcc05c87[m fix(wiki): move section that isn't about git
+[33m61e187a[m fix(wiki): broken links
+[33m7ec64e3[m fix(wiki): update titles and instruction sequencing - sections may include more steps than just "install" - push to read about a system before completing the following instructions
+[33m10c0312[m fix(wiki): typo
+[33m0070a69[m fix(lab): rename NEW labels to UPD and improve setup steps
+[33mb2c25af[m feat(wiki): add language server section to VS Code wiki
+[33mb5cfc1e[m feat(wiki): explain what vs code is
+[33m49f0066[m fix(wiki): typo
+[33m44b5e29[m fix(setup): make note about the NEW label more prominent
+[33ma9711b2[m feat(wiki): add images
+[33mc6e967c[m feat(wiki): add section about PATH
+[33mb5aea3e[m feat(wiki): explain how to look at the open terminals
+[33mce49b83[m feat(docs): explain how to expand the sidebar with open terminals
+[33mdb45524[m refactor(wiki): explain how to look at the current terminal in a separate section
+[33m45bb42d[m fix(wiki): remove unnecessary lines
+[33m1a3dfb8[m fix(wiki): add missing toc item
+[33maba3a1d[m fix(wiki): cover the case with multiple open terminals
+[33mcd28bea[m fix(wiki): add hyphens to split alt names
+[33mc4010d3[m fix(wiki): reference a section with instructions
+[33m2b3e8ea[m fix(docs): ask to check shell before running commands
+[33m400f0a8[m fix(wiki): add missing step for macos
+[33m7ac5612[m feat(wiki): explain how to set up vs code
+[33m6a5961b[m feat(wiki): explain how to add vs code to path
+[33m69df3c2[m fix(docs): improve wording
+[33mbeb129d[m fix(wiki): improve wording and remove unnecessary link
+[33m7953952[m fix(docs): reference the right section
+[33mef0325a[m fix(wiki): improve formatting and example in the instructions for installing a vs code extension
+[33ma7cdcdb[m feat(wiki): explain how to delete a terminal
+[33m388b061[m refactor(wiki): move section about vs code setup lower
+[33m7b0bcf1[m feat(docs): show how vs code is related to WSL
+[33mb53689c[m feat(instructors): add meeting report for lab 4 iteration 5
+[33me4acff8[m chore(nix): exclude node_modules from typos and markdownlint
+[33m856f7b4[m fix(lab): fix broken links in task files and index
+[33m16b623d[m fix(wiki): add missing sections referenced by task files
+[33m601428b[m fix(claude): fix script path in get-meeting-transcript skill
+[33m437ebe0[m chore(nix): prefix command groups with numbers for stable ordering
+[33m3fd576c[m refactor(nix): merge instructors devshell into default
+[33m79140aa[m style(instructors): format post-process-lychee.py with ruff
+[33m4a0aa6e[m refactor(backend): rename src/ to backend/, move tests/ to backend/tests/
+[33mcf0aec1[m Merge pull request #3 from inno-se-toolkit/improve-lab
+[33mf737ef5[m docs(docs): update sequence diagram for runtime token input
+[33m5cb773d[m chore(git): ignore tmp directory
+[33meebf6ca[m feat(frontend): replace build-time token with runtime input
+[33mde24f36[m fix(backend): replace wildcard CORS with configurable origins
+[33me2ad367[m feat(caddy): serve built frontend and proxy api requests
+[33m16a1814[m docs(claude): reference architecture doc for code editing
+[33mb7ab7a7[m feat(frontend): migrate frontend from JavaScript to TypeScript
+[33m6ac871a[m feat(claude): reference code conventions for src, frontend, tests
+[33md5f495b[m feat(docs): add code conventions mapped to ISO 25010 quality attributes
+[33m107b96d[m feat(docs): add database scope for SQL files and migrations
+[33mf36dc27[m refactor(claude): move commit conventions to conventions/ subdirectory
+[33m1149097[m feat(claude): extract commit conventions into docs and simplify skill
+[33mdb8cb78[m feat(docs): init readme, vision, architecture
+[33m4da28d4[m fix(docs): path to wiki
+[33m9ce535b[m Merge pull request #2 from inno-se-toolkit/improve-lab
+[33m8a45035[m fix(git): lab design repo name
+[33m2c202df[m feat(config): split devshell into default and instructors shells
+[33mf6432c6[m feat(docs): add Nix installation step to setup and create wiki/nix.md
+[33m5e4ef34[m docs(wiki): add api-port, frontend-port, frontend-url placeholders
+[33me942cee[m fix(lab): resolve all TODOs in task-3
+[33m92966e5[m chore(config): add nodejs_22 to nix devshell
+[33m07a1118[m feat(src): add CORS middleware to FastAPI app
+[33m9d752cd[m feat(src): add React+Vite front-end
+[33m16f2346[m fix(wiki): use a generic repo name
+[33m0c38cd6[m fix(lab): update repo name references from lab-3 to lab-4
+[33mdfc9961[m fix(config): update POSTGRES_DB default from lab3 to lab-4
+[33ma651a36[m docs(wiki): replace hardcoded db name with <db-name> placeholder
+[33m76df515[m fix(src): rename tables to follow database naming conventions
+[33me59a3ec[m docs(conventions): add database naming conventions section
+[33mae34ce0[m fix(src): fix interaction bugs and add FK constraints
+[33m921ab4c[m fix(app): remove old unused code
+[33me535257[m fix(lab): fill in task-2 TODOs with concrete bug and test details
+[33m8147dd3[m test: add unit and e2e test structure with initial passing tests
+[33m7b8bfca[m refactor(src): extract _filter_by_item_id helper in interactions router
+[33m74c5228[m Merge pull request #1 from inno-se-toolkit/improve-lab
+[33m563859f[m Merge remote-tracking branch 'origin/main' into improve-lab
+[33m0d93b6c[m feat(lab): update README for lab-4 content
+[33m03a3256[m feat(lab): replace lab-3 tasks with lab-4 content
+[33m81455b1[m Merge pull request #104 from inno-se-toolkit/improve-lab
+[33mba8d16a[m chore(config): add auto-generated ToC to conventions files
+[33me06fbef[m feat(config): add conventions-lab.md and fill coverage gaps
+[33mb8d104d[m fix(config): fill coverage gaps in conventions split files
+[33m7bfd58e[m refactor(config): split lab conventions into task, wiki, and common files
+[33m26e389a[m feat(config): add find-empty-sections skill for wiki
+[33mdcb22d9[m fix(lab): add TODO comments for missing wiki explanations in questionnaire
+[33m5b7b559[m refactor(docs): move analysis sections from python to testing wiki
+[33m5e4d467[m fix(docs): add cross-links for Host and Port in URL components
+[33m1788eb3[m fix(docs): fill empty sections in Linux wiki
+[33mb25f38e[m fix(docs): fill empty pull request sections in GitHub wiki
+[33mda28e63[m fix(docs): add description to Feature flag section in web-development wiki
+[33mda14e7d[m fix(docs): fill empty sections in testing wiki
+[33m3fd2f02[m fix(docs): fill empty sections in Python wiki
+[33me5512af[m Merge pull request #103 from inno-se-toolkit/improve-lab
+[33m20bebd4[m fix(config): add language specifier to fenced code block in commit skill
+[33me3e45f2[m fix(github): don't ignore linter errors
+[33m37190a2[m chore(config): improve /pr skill summary rules
+[33m17fdee3[m fix(docs): rename appendix to wiki
+[33m57ce6ba[m refactor(config): move lab-design submodule to instructors/
+[33m9c970da[m refactor(docs): move git-workflow to wiki
+[33m1d24da8[m fix(docs): fix links after migrating files to the wiki directory
+[33m24b02d5[m refactor(wiki): move image
+[33m05c20f0[m fix(scripts): match broken file links only inside URL delimiters
+[33m8c23752[m refactor(wiki): move appendix files into wiki
+[33m46f272f[m Merge pull request #101 from inno-se-toolkit/improve-lab
+[33m61c993e[m fix(docs): improve formatting
+[33m6157766[m feat(docs): add note about the default branch
+[33m5894b87[m feat(docs): add section about the default branch
+[33mf1c4cbe[m fix(docs): update format of placeholder list
+[33mb5d6f45[m feat(docs): explain placeholder repo-owner-github-username
+[33m985eb3d[m fix(docs): add cross-links
+[33m182f6c5[m fix(docs): correctly write PR branches
+[33m7f4db83[m fix(docs): use a specific placeholder for the task branch name
+[33m0b0d520[m fix(docs): block name position
+[33mbdbdca7[m fix(images): background size
+[33m95c6f25[m fix(docs): remove tag to allow toc auto-updates
+[33mf7c2347[m fix(docs): section title
+[33m29f86da[m refactor(docs): move pull-and-rebase instructions to git-vscode appendix
+[33m8b54e6d[m fix(docs): update links to files
+[33m326547e[m feat(instructors): add setup instructions
+[33m1d226b3[m feat(instructors): add meeting report prompt
+[33m90aa832[m feat(instructors): add script for processing meeting transcripts
+[33me2e8dc8[m chore(config): update conventions path after move to instructors/context
+[33m8439a90[m refactor(docs): move lab conventions to instructors/context directory
+[33m165db68[m fix(nix): update link
+[33md9a6494[m refactor(scripts): move lychee post-processor to instructors directory
+[33m1b15d38[m feat(config): add --merge flag support to get-meeting-transcript skill
+[33md126f20[m fix(config): emphasize bullet list rule in commit skill
+[33m0e2bdda[m chore(config): replace condensed conventions with pointer to source
+[33m1a3d9ab[m chore(config): exclude lab-design from conventions check
+[33m4d2bd51[m feat(config): add review-meeting-report skill
+[33me1c4e61[m fix(config): use git rev-parse to cd into submodule root safely
+[33ma778998[m fix(docs): typo
+[33m0fdaa24[m fix(config): match full relative path in lychee-locate prefix adjustment
+[33me376cd8[m fix(config): use ROOT_DIR for lychee glob and Nix store path for script
+[33m979b387[m fix(docs): improve error message for PRs from forks
+[33m33b9211[m fix(docs): align options wording with Method N: pattern in conventions
+[33m302dc82[m fix(config): enforce one commit per skill invocation
+[33m2b73423[m feat(config): handle "staged" argument in commit skill
+[33m2ebc061[m fix(docs): move Conventional Commits under new Commit section in git appendix
+[33me21e62e[m feat(config): add submodule detection rule to commit skill
+[33m48fa5e8[m fix(docs): apply Method N: pattern consistently to little ToCs
+[33mc16adb2[m fix(docs): remove duplication in the instructions
+[33m6d4b6c8[m feat(config): add get-meeting-report skill
+[33m7109ac1[m feat(config): add get-meeting-transcript skill
+[33mc31d9dc[m fix: swap Caddy and Postgres ports, add env-file to docker compose ps
+[33m26cdc14[m Merge pull request #74 from inno-se-toolkit/improve-lab
+[33m44302ee[m fix(docs): use a better article
+[33me209671[m fix(docs): links
+[33m1fd74a5[m fix(docs): explain what students see
+[33m0e336bd[m Merge pull request #55 from inno-se-toolkit/improve-lab
+[33md0a9c10[m fix(docs): improve start services instructions - mention to start docker desktop - provide a link to the docker compose up docs section
+[33m464469e[m fix(docs): explain what happens in cp
+[33m926f689[m feat(docs): add SSH daemon, ssh-agent, and login method sections
+[33m0730841[m fix(docs): convert open-file methods to little ToC format
+[33med4e0e9[m Merge pull request #52 from inno-se-toolkit/improve-lab
+[33m7557d31[m fix(docs): tell not to complete steps if vm exists or the key exists
+[33m317e4a3[m fix(docs): add anchor link to <your-vm-name> reference in vm appendix
+[33m4e90f14[m fix(docs): formatting
+[33m5f58ff9[m fix(docs): remove trailing full stops
+[33ma64b1ea[m Merge pull request #48 from inno-se-toolkit/improve-lab
+[33m1fabaa0[m feat(docs): add GitLens method to resolve merge conflict section
+[33m09aaeb0[m feat(docs): write Merge conflict section and move how-to to git-vscode
+[33m4699639[m fix(docs): add little ToC with steps to Configuration section in git appendix
+[33me3efda8[m feat(docs): fill in Linux distro section with descriptions
+[33mfabc0d3[m feat(docs): fill in operating-system appendix with OS and WSL content
+[33m117abc6[m fix(config): report all occurrences of each broken link per file
+[33mb128a54[m fix(config): show links exactly as written in source for lychee-locate
+[33m2b5f950[m fix(config): shorten file:// URLs to relative paths in lychee-locate output
+[33md408f98[m feat(config): add ANSI colour output to lychee-locate
+[33m7e95730[m fix(config): correct column offset for relative-path links in lychee-locate
+[33ma48a92a[m feat(config): pipe lychee output through lychee-locate for file:line locations
+[33m557c564[m feat(config): add lychee-locate script to annotate broken links with file:line
+[33m89a6f5a[m refactor(docs): move VM hardening to security/vm-security.md
+[33m790820b[m refactor(docs): rename http-auth sections to HTTP authentication and authorization
+[33m4f22bf4[m refactor(docs): move auth sections from web-development to http-auth
+[33m2cbab01[m fix(docs): replace auth status code table with linked bullet list
+[33m7c84920[m refactor(docs): move Swagger UI from web-development to swagger appendix
+[33m222cea3[m feat(docs): add Authentication and Authorization sections to web-development appendix
+[33maf46452[m docs(conventions): clarify that Markdown All in One auto-generates the ToC
+[33ma024834[m fix(docs): replace setup.md anchor links with vs-code.md links in task-1
+[33m51dd8ba[m docs(conventions): document logical step grouping with #### sub-sections
+[33mc334021[m refactor(docs): regroup task-1 steps with numbered sections
+[33m1811f79[m Merge pull request #47 from inno-se-toolkit/improve-lab
+[33mc774081[m chore(config): update lab-design submodule to latest
+[33m6f4b304[m chore(config): update source-of-truth reference to lab/design/conventions.md
+[33m1d92aa2[m refactor(docs): move lab/conventions/design.md to lab/design/conventions.md
+[33m22c4816[m chore(config): rename lab/design submodule to lab/lab-design
+[33m804fb23[m refactor(conventions): trim verbose examples in sections 8, 10, and 11
+[33m275b67c[m docs(conventions): note that inline file templates are canonical starting points
+[33me0964a6[m feat(docs): add lab/conventions/design.md from lab/design/create-lab.md
+[33m0e93a62[m docs(memory): add compound-phrase linking rule to lab conventions
+[33maaa194a[m fix(docs): add missing cross-references in file-formats appendix
+[33me16b035[m feat(docs): add Markdown in this project section to file-formats appendix
+[33mde46a6d[m refactor(docs): convert flat labels to sub-sections in file-formats appendix
+[33m37b7095[m refactor(docs): move Docs sections before examples in file-formats appendix
+[33mdd4daa6[m feat(docs): expand file-formats appendix with common formats
+[33m429e6fc[m feat(docs): write file-system appendix
+[33m20e57da[m chore(config): require imperative mood and bullet list in commit body
+[33mf0924fc[m fix(docs): fix 6 broken fragment links across 4 files
+[33ma93a4bb[m feat(docs): move resetting the database to new docker-postgres appendix
+[33mb8aceb6[m feat(docs): move SQL basics from database appendix to new sql.md
+[33mcccddb6[m Merge pull request #30 from inno-se-toolkit/improve-lab
+[33m392dd86[m chore(config): compare against origin/main in pr skill
+[33md7f9e80[m chore(config): add commit body guidance to skill
+[33m539abd5[m fix(docs): add missing tracing steps from endpoint to model in task-2
+[33m8ac7001[m fix(src): set enrolled_at on learner creation
+[33m5539624[m feat(docs): add Machine section to computer-networks appendix
+[33m4e51a1c[m fix(docs): add cross-references to vm appendix
+[33m6361abc[m fix(docs): replace TODO with What is a VM section
+[33m17e41d0[m fix(docs): remove duplicate cross-reference links in networks appendix
+[33m3859237[m refactor(docs): move localhost before remote host in networks appendix
+[33m7cafd61[m feat(docs): add content to computer-networks appendix
+[33mf7bc867[m feat(docs): update design submodule with appendix conventions
+[33m9d5c927[m feat(docs): add content to Caddy appendix
+[33m0de14b4[m refactor(docs): move Bash section from shell.md to bash.md
+[33mb89ca67[m feat(docs): add Login shell section to shell appendix
+[33m877eefb[m fix(docs): add cross-reference links to Shell prompt and Shell command sections
+[33m5e673ac[m feat(docs): add Shell prompt and Shell command sections
+[33mc9d85c2[m fix(docs): nest Install Docker under What is Docker section
+[33m8a69893[m refactor(src): remove unused Item type alias from item.py
+[33m1c02a9d[m fix(docs): correct ItemRecord reference in task-3 POST tip
+[33m8bc7eb9[m Merge pull request #26 from inno-se-toolkit/improve-lab
+[33m4dbed80[m feat(docs): add visualization
+[33m90c00c5[m feat(docs): add Image and Container explanations to Docker appendix
+[33m5b34f26[m chore(config): add rule for separate commits on unrelated changes
+[33mf4eb279[m fix(docs): link
+[33m580f255[m fix(docs): replace duplicate curl steps with cross-reference in web-development
+[33m48dd5aa[m feat(docs): add content for git, source, bash, jq, find, ripgrep sections
+[33m6ff3a10[m feat(docs): add curl section
+[33m2e2ec47[m fix(docs): flatten nested list in copy SSH authorized keys section
+[33mbab5cea[m feat(docs): add step for setting up a user for the autochecker
+[33m3a2904a[m feat(docs): add public key
+[33mbc50da2[m feat(docs): move autochecker setup to vm-autochecker appendix
+[33m5b7be19[m fix(docs): need to run the server and tests in different processes
+[33m8473e63[m Merge pull request #16 from inno-se-toolkit/improve-lab
+[33m10e2013[m fix(docs): wording
+[33m5fdf667[m feat(claude): add skill for pr
+[33m415f7d0[m fix(nix): include anchors
+[33me8801fd[m fix(docs): broken link
+[33m00245b4[m feat(docs): add create-lab to memory
+[33mb123604[m fix(docs): add link
+[33m9261d30[m fix(docs): links
+[33mf89d584[m fix(docs): improve link text
+[33m73ca039[m fix(docs): title formatting
+[33me722b10[m feat(docs): add section on going back
+[33m7b13c4f[m fix(docs) numbering
+[33m2adc365[m fix(docs): simplify instructions on creating a new shortcut
+[33m32fe62c[m fix(docs): simplify the explanation on setting a shortcut
+[33mb3f7710[m Merge pull request #7 from inno-se-toolkit/improve-lab
+[33m3887027[m fix(docs): field names
+[33m8a6628a[m fix(docs): task 2
+[33m4a7ffe3[m feat(docs): move appendix index to repo root as full repo index
+[33mb93953f[m feat(docs): add appendix index
+[33me8b99f0[m Merge pull request #6 from inno-se-toolkit/improve-lab
+[33m981e5db[m fix(docs): remove section
+[33mbad958f[m fix(docs): introduce the <api-token> placeholder
+[33m7a2e7e4[m fix(docs): update toc - remove http
+[33mc7fae29[m feat(docs): add swagger docs
+[33mb31ddd1[m fix(docs): link
+[33m02ca15c[m feat(docs): add localhost section
+[33m17b9663[m feat(docs): add docs for caddy
+[33m194d413[m fix(docs): add missing sections in toc
+[33m656d72e[m fix(docs): update pgadmin values and add explanations
+[33mb26f5cb[m fix(docs): add missing step
+[33m64579f8[m feat(docs): add section about json
+[33ma81dca7[m fix(docs): link
+[33mc1f31bb[m fix(docs): link
+[33m9e52281[m fix(docs): link
+[33m72c9918[m fix(docs): update instructions on put requests
+[33mf794794[m fix(docs): update instructions on updating the api_token
+[33m3b353d8[m fix(docs): write about observing responses in a consistent manner
+[33mbb8e8e6[m fix(docs): mention to open a new terminal
+[33mcffa691[m fix(docs): instruct to run services in different terminals
+[33m7fbd690[m fix(docs): update post instructions
+[33ma613149[m fix(docs): update get instructions
+[33m219b855[m fix(app): fix offset-naive/aware datetime mismatch on item creation
+[33mbe7d6cf[m fix(app): include only src when running locally
+[33m4987c10[m fix(app): use constants for status codes
+[33mc58e0d2[m fix(docs): instructions on resetting the database - stop and run only postgres - provide links to files and docs
+[33m3b97f14[m fix(docs): improve the default shell instructions
+[33m2555cf9[m fix(docs): update expected shells - allow only bash on Windows - allow any shell on macOS and Linux
+[33mc6189e7[m fix(docs): improve instructions on the go back command
+[33m1051c56[m fix(docs): improve task 1 steps
+[33m29f48fe[m feat(docs): move HTTP section to dedicated http.md appendix
+[33mfbb034d[m fix(docs): remove old screenshot
+[33m8f89a8d[m fix(docs): remove optional label from stop services step and fix docker link
+[33mdcd5a2e[m feat(docs): group docker compose commands under Commands section
+[33m5c88d13[m feat(docs): add intro section and improve Docker links in compose appendix
+[33mbe85eba[m feat(config): add commit skill with conventional commits conventions
+[33m10a761a[m feat(docs): extract Docker Compose commands into dedicated appendix
+[33m7fe59f8[m feat(docs): add Service section to Docker appendix and link from setup
+[33m2fa338c[m fix(docs): replace TODO with explanation of services and containers
+[33mdc0ce0e[m fix(docs): display Qwen images side by side with responsive wrap
+[33m746ec00[m fix(docs): update wording based on the method of disabling the endpoints
+[33m56e9170[m feat(docs): add screenshots
+[33mf9f09fd[m fix(docs): add "new" labels
+[33m1659389[m feat(docs): explain why need to install new deps
+[33mbf93c88[m fix(docs): add more context in the uv installation instructions
+[33m01762a9[m fix(docs): restructure and extend the section about services
+[33m807d114[m fix(docs): links
+[33m58f5f35[m feat(docs): add alert that the repo is not finished
+[33m6dc73c7[m Merge pull request #5 from inno-se-toolkit/improve-lab
+[33m151b88c[m fix(docs): typo
+[33ma5ce153[m fix(docs): links
+[33mbab7766[m feat(docs): add qwen screenshots
+[33m9da8bbd[m fix(docs): remove unnecessary step numbers
+[33m4f98227[m fix(docs): group steps for services and make looking at swagger a separate step
+[33md4ecf43[m feat(docs): add notes on steps - explain why setup is hard - explain the `(new)` label
+[33mfb1aea5[m fix(docs): make setting the default shell on windows a required step for the lab
+[33m370d70d[m fix(docs): make opening a terminal a separate step
+[33maf41428[m feat(docs): add toc
+[33ma3f30fe[m fix(docs): explain how to check cwd
+[33m5de253f[m feat(docs): add link to api guide by zapier
+[33m17acb0f[m fix(docs): add links to docs
+[33m2384057[m fix(docs): explain how to stop services in a separate section
+[33mc148d7f[m fix(docs): formatting
+[33mdac1852[m fix(docs): mark cloning as new because the repo is new
+[33mc9f5c10[m fix(docs): links to appendix
+[33m9b37776[m fix(docs): add prerequisite
+[33m5a03713[m fix(docs): make the whole fork instruction a link text
+[33md3fbe4a[m fix(docs): links to sections
+[33m44c1e1e[m fix(docs): improve starship instructions - show the result
+[33m9f4734a[m fix(docs): use a better link
+[33mf5fa12b[m fix(docs): improve title wording
+[33m6d7786e[m fix(docs): links
+[33mf9c850b[m fix(docs): mark with (new) steps that should be completed in this lab
+[33m5cc8d3a[m refactor(docs): move setup to tasks
+[33m3b383fa[m fix(vscode): add comment
+[33mf6bf61b[m fix(vscode): enable synchronous scrolling in markdown preview
+[33me2fa0e2[m feat(docs): add section about setting shortcuts
+[33ma919c7b[m chore(design): update submodule
+[33m55c4c1a[m docs(appendix): add placeholders index file
+[33ma004464[m chore(design): update
+[33m3d67817[m chore(design): update
+[33m194d103[m fix(docs): rename steps section
+[33mc206970[m fix(docs): use numbers provided by the extension "markdown all in one"
+[33m8370e85[m chore(design): update
+[33m135a943[m Merge pull request #4 from inno-se-toolkit/improve-lab
+[33m1602037[m fix(github): provide pat to actions/checkout
+[33m718e7f5[m fix(github): use token during checkout to checkout the private repo
+[33m81a7e4f[m chore(design): bump submodule
+[33mdefb56f[m feat(docs): add screenshot for PAT permissions
+[33m1d60cfe[m feat(docs): add section about PAT
+[33ma7ca7dc[m fix(docs): heading level
+[33ma1e178c[m fix(docs): explain prerequisite for using the shortcut
+[33m05bbd7c[m feat(github): add workflow for linting markdown docs - lint docs - check links
+[33m8766901[m fix(git): gitignore lychee cache
+[33mc95cb37[m fix(nix): enable lychee cache
+[33mb42f2e1[m feat(flake): add lychee to devshell
+[33mde91c2e[m fix(flake): rename group
+[33m6c36f1c[m feat(docs): add section about pgadmin
+[33me20ec68[m fix(docs): rename "PgAdmin" > "pgAdmin"
+[33macfb0ba[m fix(env): use custom ports
+[33m3411a02[m fix(env): variable description
+[33m4bb1552[m chore: update lab/design submodule (lint fixes)
+[33mda4253b[m feat: add lint-docs command and fix lab-plan warnings
+[33mfe5feb9[m Merge pull request #3 from inno-se-toolkit/improve-lab
+[33m39cefa2[m fix(docs): numbering
+[33mc225814[m chore: update lab/design submodule (iteration-3 plan updated)
+[33mb27bcff[m docs: update tasks for feature flags; clarify 401 vs 403 in task-1
+[33m16ffb30[m feat: add feature flags for enabling interactions and learners routers
+[33ma061622[m refactor(docs): extract inline formatting rule from links section
+[33m20aeddb[m docs: remove CONTRIBUTING.md superseded by create-lab.md
+[33mfd577e8[m fix(dev): switch find-broken-links from markdown-link-check to lychee
+[33m9f7fa85[m fix(docs): replace indented alerts with bold fallbacks in task-4
+[33m620d66c[m fix(docs): replace indented alert with bold fallback in task-1
+[33m62f559c[m fix(docs): improve clarity in git-workflow
+[33m3c795de[m fix(docs): split compound instruction in setup step 12
+[33m72dfdf5[m fix(docs): link
+[33m295b539[m fix(docs): formatting
+[33m23dd7e8[m fix(docs): add missing step to create software-engineering-toolkit directory
+[33m81a7108[m fix(docs): fix setup headings and add shell checks for Windows steps
+[33mcfea62c[m fix(docs): fix broken link in SSH setup verification
+[33madf80ff[m fix(docs): remove hardcoded parent directory from clone instructions
+[33m1cb9ea9[m fix(docs): add missing Install Docker section to appendix
+[33m6dc44c0[m Merge pull request #2 from inno-se-toolkit/improve-lab
+[33ma5ee940[m fix(docs): clarify CI commands and PR reference in optional task 2
+[33mc3642bf[m fix(docs): add file references and commit message to optional task 1
+[33mff46273[m fix(docs): make step 12 label consistent with other VM steps in task 4
+[33ma7a2246[m fix(docs): reformat task 4 step 3 as options instead of sequential steps
+[33m534d3e9[m fix(docs): add restart cross-reference in task 3 step 4.2
+[33m7edef1a[m fix(docs): restructure task 2 commit flow to be incremental
+[33m005050e[m fix(docs): wrap terminal command in numbered list in task 2 step 5
+[33mf97227b[m fix(docs): split compound instruction in task 1 step 11
+[33m9c4466e[m refactor(docs): move Python setup instructions to python.md appendix
+[33m28565aa[m refactor(docs): move Git config instructions to git.md appendix
+[33m4d61dcd[m refactor(docs): move GitHub settings instructions to github.md appendix
+[33m1244569[m fix(docs): correct PgAdmin instructions based on reference
+[33m4a2ec0e[m refactor(docs): extract PgAdmin instructions into a dedicated appendix
+[33m37d2b08[m fix(docs): remove unnecessary sign-in steps from Markdown preview instructions
+[33m4b9a137[m fix(docs): add links for file paths in setup.md
+[33m0bf6c76[m refactor(docs): move label instructions from setup.md to github.md appendix
+[33m9564eca[m docs: add tip about resetting the database after schema changes
+[33m4d4b871[m feat: restore item hierarchy with DB-backed type, parent_id, and JSONB attributes
+[33m1a6fccc[m refactor: uncomment interactions endpoint, disable via router registration
+[33mf005ec3[m fix: resolve type errors instead of ignoring them
+[33m23635ec[m fix(docs): fix broken links, heading levels, and formatting across tasks
+[33mbd53741[m feat: rewrite Lab 2 to Lab 3 — PostgreSQL, API key auth, three-tier resources
+[33m925c6ca[m chore(docs): add design
+[33m9eabf6f[m fix(docs): remove old plan
+[33m417c81b[m fix(docs): improve the diagram - increase size - update repo name - use templates - correct step numbers
+[33mbe53b42[m fix(docker): use university cache proxy to avoid "too many requests" errors
+[33m75a8fdd[m chore(design): update design
+[33m8c586fd[m chore: update design
+[33m167cd0f[m chore: add lab/design as git submodule
+[33m19fbf2a[m fix(docs): replace username with a completely neutral one
+[33ma2caccc[m fix(docs): update lab repo links
+[33m152cc00[m fix(docs): mention github where mentioning username
+[33m8e55419[m fix(docs): replace johndoe with a more neutral github username
+[33m0e5db1b[m fix(docs): links
+[33m403bde3[m fix(nix): update the command for broken links
+[33m3791fb1[m fix(gitignore): ignore direnv dir
+[33me46755f[m feat(direnv): add .envrc
+[33m52a3444[m feat(nix): add flake
+[33me360d55[m docs: add lab 3 structure plan for review
+[33mdd461a4[m Merge pull request #86 from inno-se-toolkit/improve-lab
+[33m8d08196[m fix(docs): update VM docs
+[33mbb0b570[m fix(docs): update docs about ssh
+[33mb5a9089[m feat(docs): add docs about file system
+[33m71f0d1d[m fix(docs): move shell docs
+[33m89bb2bf[m fix(docs): add sections
+[33m6d27604[m fix(docs): instructions on opening a directory
+[33mbf9e7a2[m fix(docs): run lsof with sudo
+[33m2cd80a3[m feat(docs): add section
+[33m2547fab[m refactor(docs): move
+[33m8c28347[m Merge pull request #81 from inno-se-toolkit/improve-lab
+[33m0c3a32c[m fix(docs): term
+[33m794d229[m fix(docs): improve path docs - provide better examples
+[33maf6d0b7[m fix(docs): links
+[33m64156d3[m fix(docs): broken links
+[33mcc84e75[m fix(docs): add links to file-path
+[33m64e6c8c[m fix(docs): make paragraph, not steps
+[33m40ab7c4[m Merge pull request #68 from inno-se-toolkit/improve-lab
+[33mc52aa67[m fix(docs): improve vm instructions
+[33mdb967e4[m fix(docs): reorder and update instructions
+[33mbd5ea14[m fix(docs): remove unnecessary steps
+[33m9ea9569[m fix(docs): recommend to recreate
+[33m635a429[m fix(docs): vm instructions
+[33m51d0d46[m fix(docs): item index
+[33me67cc18[m fix(docs): don't require adding host to ssh
+[33m44272d9[m fix(docs): mention to reopen in wsl
+[33m20e5750[m fix(docs): python version
+[33m4940df0[m Merge pull request #56 from inno-se-toolkit/improve-lab
+[33m5fe7255[m fix(docs): make install ubuntu 24.04
+[33mb24a317[m fix(docs): improve docs - explain how to open a file using code - explain how to install extension
+[33mc50d46b[m fix(docs): direct to open directory in WSL
+[33m68a3034[m fix(docs): improve the paths section
+[33me023788[m fix(docs): update the title
+[33m73b19ac[m fix(docs): improve the title
+[33m77e6e67[m fix(docs): update the section title
+[33m03501c8[m fix(docs): improve setup - group sections - update instructions for git and windows
+[33mf83fb4b[m fix(docs): rename upstream
+[33m32c3d01[m fix(docs): mention to not wait
+[33mf8f5b4b[m feat(docs): explain how to make the repo public
+[33m5f3660b[m Merge pull request #40 from inno-se-toolkit/improve-lab
+[33m95a7b89[m Merge branch 'main' into improve-lab
+[33mb96f236[m fix(docs): add step about setting up ssh
+[33m6b7afe5[m fix(docs): update troubleshooting instructions
+[33mcb55730[m fix(docs): use sections
+[33m95f9db3[m refactor(docs): format
+[33m98292c4[m fix(docs): update cross-platform parts of the instructions
+[33mc86bd92[m fix(docs): tell to check the shell before setup
+[33ma876d7c[m fix(docs): links to docs
+[33ma15eccc[m feat(docs): provide a link to docs about python
+[33m18afa08[m fix(docs): refer to the instructions in the appendix
+[33m353770a[m fix(docs): directo to set the default shell
+[33m957768b[m feat(docs): explain how to open a file
+[33m609f312[m feat(docs): explain how to open a directory in wsl
+[33m3b7e099[m fix(docs): add screenshots
+[33m4366b37[m fix(docs): simplify the instruction
+[33m4e78bc4[m fix(docs): explain where steps start
+[33mddb0619[m feat(docs): add docs on file formats
+[33mfd6f4f4[m fix(docs): refer to existing instructions
+[33m3d91f88[m feat(docs): explain how to open a markdown preview
+[33mfd319c6[m feat(docs): add common actions section
+[33m39d5a9a[m fix(docs): clarify precondition
+[33mb6ac326[m feat(docs): add screenshots
+[33mc298ae4[m fix(docs): simplify instruction
+[33m82c8037[m feat(docs): add section on linux distros
+[33m66db489[m feat(docs): add section on setting the default shell
+[33m401c959[m feat(docs): add section on setting up running vs code in wsl
+[33m7b8e32d[m fix(docs): specify locations
+[33m1418838[m fix(docs): section titles
+[33m9e35561[m feat(docs): add panel toolbar section
+[33m679724c[m feat(docs): explain how to check the current shell
+[33mdc5ddd8[m refactor(docs): rename file
+[33m8c1fd19[m fix(docs): replace image
+[33mdbc3a7d[m fix(docs): clarify the duration of owning a university VM
+[33m932f915[m fix(docs): rename file with vm info
+[33m06b1802[m fix(docs): rename folders to explorer and update docs
+[33m0abac5f[m fix(docs): use quick open when instructing to open a file
+[33m9e42225[m fix(docker): use uv image from dockerhub
+[33mc045848[m feat(docs): add steps
+[33m5ee8258[m fix(docs): heading level
+[33m9e4beb1[m fix(docs): add SSH step
+[33m89ca398[m fix(docs): heading levels
+[33m2775333[m feat(docs): add terminal selection list
+[33m65ebc42[m fix(docs): link
+[33m2ed605c[m fix(docs): move section
+[33m225e932[m fix(docker): add section
+[33mca70fdc[m fix(docs): add section about the coding agent
+[33m00b4067[m fix(docs): add note about uv
+[33m927a9b2[m fix(docs): add uv docs
+[33m1223a21[m fix(docs): update wsl instructions
+[33m8d1e7fc[m feat(docs): add screenshot
+[33m37978ad[m Merge pull request #19 from inno-se-toolkit/improve-lab
+[33m1c5dc01[m fix(python): remove pyright
+[33m74601f2[m fix(docs): add table of contents
+[33m53e5555[m fix(docs): name
+[33mef2f9c7[m fix(docs): move gitlens description to a new section
+[33mea89fec[m Merge pull request #17 from inno-se-toolkit/improve-lab
+[33me4db832[m fix(docs): update wsl instructions
+[33mc11ec27[m feat(vscode): add extensions
+[33m22df3eb[m docs: simplify SSH guide — bash/zsh only, remove PowerShell and Git Bash (#14)
+[33mdd963bc[m Merge pull request #12 from inno-se-toolkit/improve-lab
+[33m76dc9f4[m fix(docs): move note inside the step
+[33m78b7683[m fix(docs): section name
+[33mc8e4c18[m fix(docs): warn to use the VM shell
+[33m35b2e48[m fix(docs): simplify instructions for cloning
+[33m2b1d887[m fix(docs): improve wording
+[33m18b8f61[m fix(docs): explain what we mean by repo-url
+[33m984c83a[m fix(docs): change title
+[33m811fdb7[m fix(docs): simplify instructions
+[33m3cdf494[m fix(docs): improve wording and add links
+[33m67929ba[m fix(docs): explain repository and owner
+[33mea2ceca[m fix(docs): remove pronoun
+[33m43aabe1[m fix(docs): use a more general term
+[33m31982d0[m fix(docs): add section about github username
+[33mc96687d[m fix(docs): simplify instructions on opening the repo directory
+[33mc36fca4[m fix(docs): remove step with creating a directory
+[33m7453072[m fix(docs): update instructions on cloning the fork
+[33m4866935[m fix(docs): add note on the repo name
+[33mf22d6b5[m fix(docs): move step with creating a directory to setup
+[33mb32f881[m fix(docs): move instructions on cloning
+[33m12270c9[m fix(docs): move instructions on opening vs code in a directory
+[33m2b68cee[m Merge pull request #11 from inno-se-toolkit/improve-lab
+[33mfaa2246[m docs: add clickable URLs and FastAPI /docs tip
+[33m8f50609[m docs: fill in empty Send a GET query section
+[33mba93d98[m Merge pull request #10 from inno-se-toolkit/improve-lab
+[33me503dbd[m feat(docs): add url docs
+[33m69a58fe[m fix(docs): mention to pull and rebase
+[33mbdef582[m Merge pull request #9 from inno-se-toolkit/improve-lab
+[33md0f298d[m fix(docs): ask to create ssh key before creating a VM
+[33m08bb3c7[m Merge pull request #8 from inno-se-toolkit/improve-lab
+[33m8a048c4[m fix(docs): update docs on resolving conflicts
+[33m9814b10[m fix(docs): move lab 1 files
+[33me2e4c02[m fix(docs): simplify instructions and add details on copying the ssh key
+[33m0f1084a[m feat(docs): show public key example
+[33mf66be91[m fix(docs): link
+[33mf891921[m feat(docs): explain what is origin
+[33m016d99e[m fix(docs): formatting
+[33m0f9918f[m fix(docs): move section on detecting conflicts
+[33mf75063a[m fix(docs): generalize instructions for <branch-name>
+[33m71630ed[m fix(docs): move instructions on pulling changes
+[33m4f36a89[m fix(docs): move instructions for switching to main
+[33m0aa4384[m fix(docs): improve context - improve wording - provide links
+[33m95e7b4d[m fix(docs): clarify where to edit files
+[33mcfbae02[m feat(docs): add mocks
+[33mb6fe9e6[m feat(docs): add http communication diagram
+[33m1ef41a2[m feat(docs): add mocks
+[33mae33c4c[m fix(docs): explain port numbers
+[33ma9b94e8[m fix(docs): typos
+[33m77dbec1[m fix(docs): heading level
+[33mc487582[m fix(docs): move web server and web client docs higher to provide context earlier
+[33m14ddaac[m fix(docs): terms and links
+[33m0b9e75a[m fix(docs): terms
+[33m879cbc9[m fix(docs): structure web server and web client docs better
+[33meb81590[m feat(docs): add sections about data formats
+[33m2de7d0d[m fix(docs): rename section
+[33mbc79b50[m feat(docs): add sections on web server and client
+[33mb3ab3f1[m feat(docs): add sections
+[33m7b6ac7f[m fix(docs): improve the explanation on using a free port
+[33m4dd9f6f[m fix(docs): remove wron link
+[33me716f7c[m feat(docs): add note about copilot chat
+[33m322622b[m fix(docs): add links to docs sections
+[33ma006f16[m fix(docs): simplify methods list
+[33m572b8e8[m fix(docs): simplify the section title
+[33mbd54f0d[m fix(docs): refer to instructions in the appendix
+[33mc2100cb[m fix(docs): explain where to get <your-username>
+[33m740afd9[m fix(docs): refer to the instructions in the appendix
+[33m94886cc[m fix(docs): refer to instructions in the appendix
+[33mb5421c2[m fix(docs): improve structure
+[33mc168038[m fix(docs): remove redundant mentions of linux
+[33ma9cb4fe[m fix(docs): add links
+[33mda7b427[m feat(docs)): explain what a program is
+[33md0e1173[m feat(docs): add section about linux services
+[33m2c5442a[m fix(docs): increase heading level
+[33mba31624[m feat(docs): explain what it means to listen on a port
+[33mbbdf03f[m feat(docs): add process and pid sections
+[33me5755f9[m fix(docs): reorder sections
+[33m58f3b9b[m fix(docs): clarify which repo
+[33m8d08a62[m fix(docs): update link
+[33m184fc0d[m fix(docs): move the explanation on switching to a new branch to appendix
+[33mea9362e[m feat(docs): explain how to go to the fork
+[33ma5743cb[m fix(docs): introduce <your-username> using a section title
+[33m6762ac0[m fix(docs): introduce <your-fork-url>
+[33m6c99d9d[m fix(docs): move username docs to appendix
+[33m740859e[m feat(docs): introduce <your-fork-url>
+[33m57a9f69[m chore: delete stale optional task-4 (plan skill development)
+[33m0bf36b8[m feat(docs): add optional task 3 — implement post-order traversal
+[33m6e7d1aa[m Merge pull request #5 from inno-se-toolkit/improve-lab
+[33md74bc66[m fix(docs): can't be uvicorn because we're always running using python
+[33m1e475a1[m feat(docs): add Task 4 — deploy the web server to the VM
+[33mae73e16[m fix(docs): explicitly mention Ctrl+C to stop the server
+[33m48745ae[m fix(docs): simplify setup steps
+[33mbe963e9[m fix: replace kport with lsof for port inspection
+[33m1152677[m Merge pull request #4 from inno-se-toolkit/improve-lab
+[33m78e5aa0[m fix(docs): simplify links
+[33mdc975a8[m fix(docs): use link
+[33md5e404b[m fix(docs): clarify what main is
+[33m5e99103[m fix(docs): use a generic repo name and explain how it appears
+[33m25ed232[m fix(docs): explicitly state methods
+[33mef203fa[m fix(docs): move github flow explanation down
+[33mec79ee6[m fix(docs): link
+[33m20de852[m fix(docs): use an ordered list for a sequence of instructions
+[33m89a8b53[m fix(docs): simplify the instructions structure
+[33m7a4f726[m feat(docs):add section about fork url
+[33mb7f17d4[m fix(docs): section level
+[33m6d9f3d3[m fix(docs): update section titles
+[33m420c6c7[m fix(docs): remove section copied before
+[33m92468f5[m fix(docs): references
+[33m4126f6c[m fix(docs): clarify the pr location
+[33m5e7a4b0[m fix(docs): indentation
+[33m9c7d4d1[m fix(docs): simplify instructions
+[33m6f749cc[m fix(docs): simplify the instructions
+[33m1b9bc68[m fix(docs): extend the issue sections
+[33m4b54f96[m fix(docs): list methods explicitly
+[33m75f0c8b[m feat(docs): explain how to select an option
+[33m3ec0173[m fix(docs): make the link explicit
+[33m6581a4f[m fix(docs): use a more compact git workflow visualization
+[33md88fd54[m fix(docs): refer to a section
+[33m076e2f0[m fix(docs): increase heading level
+[33ma814fd2[m feat(docs): add section on github flow
+[33md14c380[m feat(docs): add section about github projects
+[33m447679a[m feat(docs): add sections on the repository, fork, and forking
+[33macdbe6f[m fix(docs): improve wording
+[33m59b134b[m feat(docs): explain why need low-level instructions
+[33m3a4dd18[m feat(vscode): add settings sections
+[33m7decf65[m fix(vscode): remove old comment
+[33m1b02074[m fix(vscode): remove old plantuml extension settings
+[33m552c1d3[m fix(vscode): set ruff as the default formatter
+[33mca390c5[m Merge pull request #3 from inno-se-toolkit/improve-lab
+[33mdf4b582[m chore(app): format
+[33mebd6819[m fix(docs): provide a correct endpoint link
+[33m5499921[m fix(app): improve formatting in comments
+[33m383b213[m fix(app): update item attributes
+[33m4992d0c[m fix(app): update docstring
+[33mf2b4d7f[m fix(docs): highlight comment sections better and introduce separators
+[33m49dbd83[m chore(app): format
+[33m26c6229[m feat(docs): add section about login shell
+[33ma104b8b[m feat(docs): mention what's on the VM
+[33me76b70e[m feat(docs): explain what's on the VM
+[33m77e1c47[m fix(docs): explain why need typing
+[33m0f41bb0[m fix(docs): provide the reason connected with type checking earlier
+[33m7f43a6e[m fix(docs): make comment block markers more prominent
+[33mdec9139[m Merge pull request #2 from inno-se-toolkit/improve-lab
+[33m801652c[m fix(docs): simplify the instruction
+[33m24dbb69[m fix(docs): mention the error
+[33ma06c571[m fix(docs): clarify where are the docs
+[33m719bd01[m fix(docs): move some branch and PR instructions from git workflow to the appendix
+[33m14c0b5c[m fix(docs): move docs higher
+[33mbd06646[m feat(docs): add python docs
+[33m693c0fd[m feat(docs): add sections
+[33m1ddbf52[m fix(docs): refer to web development docs
+[33m8e47f13[m feat(docs): add screenshots
+[33m370d2d5[m fix(docs): improve the title
+[33m45461f0[m fix(docs): improve the docstring - explain order - explain dfs
+[33me48028e[m fix(app): update the Order implementation - add an attribute - update docs
+[33m9df78af[m fix(docs): simplify the section title
+[33m6fc4c27[m fix(docs): remove bad example
+[33m9a44863[m feat(docs): add testing docs
+[33mcdd86d4[m fix(docs): move issues, commits, and staging to appendix
+[33m1e4bdda[m fix(docs): add missing section
+[33m33d1e12[m fix(docs): add missing section
+[33m4e775f1[m fix(docs): add sections
+[33m6bc7691[m fix(docs): improve structure and add sections
+[33med58a33[m fix(docs): add an alert
+[33m17575b7[m fix(docs): use the same ssh config entry for all platforms
+[33me61bccc[m feat(docs): add github docs
+[33m69f1916[m fix(github): bug report template
+[33m9be01fc[m fix(docs): improve linux docs - improve structure - add some missing parts
+[33me9f7b1d[m feat(docs): add screenshots
+[33md8a8d04[m fix(docs): wording
+[33m36cfb35[m fix(files): rename service
+[33mab4b327[m fix(docs): rewrite task 2
+[33m8645f81[m fix(docs): improve terminal docs - provide alternative methods to open a terminal - provide context for commands - add screenshots
+[33mf0790f5[m fix(docs): remove hallucinated method
+[33m172f0eb[m fix(docs): improve linux docs - make sections - provide definitions and links
+[33m756912b[m fix(app): use a simple for loop
+[33mbdbf2c0[m feat(ruff): add explicit return check
+[33m5ff0c58[m fix(app): add explicit return None
+[33m28c3cb1[m fix(app): add missing return
+[33mdf9a512[m fix(docs): add section about linux
+[33m4a7825f[m feat(docs): add toc
+[33m50d440c[m fix(docs): add sections
+[33mbc1c023[m fix(docs): link to command palette docs
+[33mfe28166[m fix(docs): rename `Terminal` -> `VS Code Terminal` to avoid ambiguities
+[33m5299ff4[m fix(docs): indent code blocks so that the list is ordered
+[33m2606a6b[m fix(docs): use "web server" consistently
+[33m072849b[m fix(docs): specify step by step what should happen during the first connection
+[33m89068ed[m fix(docs): add missing article
+[33m5c8c969[m docs: update readme
+[33m2d3ec9b[m Merge branch 'appendix-cheatsheets' into improve-lab
+[33m4c592bb[m feat(lab): add task 2 — identify, report, and fix a bug
+[33med3dfec[m docs(appendix): expand practical setup cheatsheets
+[33m2f1b044[m feat(docs): add toc
+[33md52d230[m fix(docs): refer to ssh instructions
+[33m74aa28d[m fix(docs): be more specific about the VM
+[33m7ae2353[m fix(docs): clarify where to get the key
+[33m12d5747[m fix(docs): section title
+[33m380255b[m Merge pull request #1 from inno-se-toolkit/improve-lab
+[33m5d61890[m fix(docs): rewrite task 3
+[33m481d28c[m fix(docker): switch to python 3.14.2
+[33me85fce0[m fix(python): switch to 3.14.2
+[33m2b3d957[m fix(vscode): enable pylance
+[33m9d53bbd[m fix(docs): update python version to 3.12.12
+[33mbecea92[m fix(python): switch to 3.12.12
+[33m2e223c3[m fix(docker): switch back to slim bookworm base image
+[33m5471f14[m fix(docker): use a smaller container and the same python version as in the project
+[33mbbb9380[m fix(python): pin dependencies (to a newer version)
+[33m2ba3b33[m fix(docker): use a newer image
+[33mbf79e93[m fix(docs): rely on the pyproject
+[33m86c6800[m fix(docs): update python version
+[33m37ec32b[m fix(python): update version
+[33mc83f3cf[m fix(git): gitignore secret env files
+[33m006d014[m fix(docs): mention to install uv
+[33ma7745e0[m fix(docs): mention to install python first
+[33ma6d9972[m fix(uv): pin python version
+[33m1863d95[m fix(docs): improve instruction
+[33mc3e0078[m fix(env): use "all IP addresses" instead of localhost so that caddy can talk outside the vm
+[33ma15309e[m fix(docs): task title
+[33m1446500[m fix(docs): improve instruction wording docs
+[33m4d7293c[m feat(docs): prepare templates for tasks
+[33m8a40159[m fix(docs): move lab setup to a separate section
+[33m8cd6a6a[m fix(docs): update acceptance criteria
+[33maa40e77[m fix(docs): add template for task 2
+[33mc0498e7[m fix(docs): env file name
+[33m2bf2631[m fix(docs): link
+[33m68558b2[m fix(docs): link
+[33mc6f143e[m feat(docs): add todo
+[33mbf34550[m fix(docs): wording
+[33mb4743ad[m fix(docs): add section about the vm context
+[33ma505ade[m feat(docs): add docs on ssh
+[33m476d551[m fix(docs): link
+[33m4fae91e[m fix(docs): clarify where to run commands
+[33maf06285[m feat(docs): add terminal bash image
+[33m2be4877[m fix(docs): add missing step to create an ssh key
+[33mf5e3f3b[m fix(vscode): remove unnecessary settings
+[33md9f633c[m fix(docs): open vs code in the right directory before running commands
+[33mbaf6467[m fix(docs): remove unnecessary step
+[33m8854b7c[m fix(docs): improve instructions on setting the default shell on windows - suggest to install WSL - set default shell using the command palette - set bash as the default shell
+[33m23fd2b4[m feat(docs): add tip for commented lines
+[33mc0659ac[m fix(docs): add missing title
+[33me3dbb47[m fix(docs): remove redundant text
+[33m4ed5c81[m fix(docs): simplify titles
+[33m90c7fa9[m feat(docs): add shortcut for toggling line comment
+[33ma37e8d3[m feat(docs): add sections about venv and python
+[33ma93a6fa[m feat(docs): explain how to open a new terminal
+[33mc813c09[m fix(docs): provide a link
+[33m1248875[m fix(docs): wording
+[33m10fbc7d[m feat(docs): add vm docs
+[33mb13afc9[m fix(docs): move shell docs
+[33mba3a876[m fix(docs): directory name
+[33m804cbe7[m fix(docs): move workspace settings step to optional steps
+[33m3364a55[m fix(docs): provide step numbers
+[33m1bf1ccb[m fix(docs): add missing step
+[33m6799474[m feat(docs): add VM steps to the setup
+[33m58124a5[m fix(docs): formulate as steps
+[33mea7bded[m feat(docs): add Linux docs mock
+[33m41506ec[m feat(docs): add steps section to additionally separate steps from the acceptance criteria
+[33m7aaa1e2[m feat(docs): visually separate the acceptance criteria from steps
+[33m120c2ce[m fix(docs): add section numbers
+[33m54ccdc5[m fix(docs): link
+[33mbf44c06[m feat(docs): add section on force stopping the web server
+[33m20415b1[m fix(docs): section numbers
+[33m39ccb5b[m feat(docs): add section on using a free port
+[33m6453fdc[m fix(docs): provide expected output
+[33m9dd3a7c[m fix(docs): wording
+[33m4088a13[m fix(docs): add section numbers
+[33m23f38f8[m fix(docs): provide more methods to view the env file
+[33mc481b3d[m fix(docs): add step numbers
+[33md4a8f70[m feat(python): add kport dev dependency
+[33meaefe98[m fix(env): decrement the port number
+[33me3a3527[m refactor(app): format
+[33m2a4011c[m chore(uv): update lock
+[33m6a5bf6a[m fix(python): update to 3.14.2
+[33m0d67692[m fix(git): gitignore secret env file
+[33m55be0ed[m fix(app): env file name
+[33md91ec91[m fix(docs): improve .env instructions - explain how to create the file - rename the resulting file (potentially with secrets)
+[33md4f8c08[m fix(docs): open the terminal after setting the default shell
+[33m7dc0e42[m fix(docs): provide shortcuts in separate sections
+[33me2a03c7[m fix(docs): remove unnecessary step
+[33m9550f36[m fix(docs): connect env variables with deployment environments
+[33md2905d2[m fix(docs): relate deployment environment to environment variables
+[33mf5648c0[m fix(docs): add logical flow
+[33m9921f14[m fix(docs): links
+[33m25d7ba8[m feat(docs): add endpoint section
+[33ma343dc8[m fix(docs): rewrite the task 1
+[33mc325842[m fix(docs): add missing article
+[33mbdc2a18[m feat(vscode): add settings on making Git Bash the default for the Terminal
+[33m5b9fa80[m feat(docs): mention what markdown is
+[33m3d9c984[m fix(docs): links
+[33mbe1fe71[m fix(docs): improve section titles
+[33m07159c7[m fix(docs): provide a link
+[33mc9937cd[m fix(docs): update and split fork instructions
+[33m1766fcb[m feat(docs): remind to sign in on github
+[33m189bc05[m feat(docs): add windows-only instructions
+[33m9f8ce74[m fix(docs): update the repo name
+[33mdc7a353[m feat(git): gitignore ruff and pytest cache directories
+[33mbef084f[m feat(uv): init lock
+[33md6824a6[m feat(python): init pyproject
+[33m030c88f[m feat(docker): init dockerfile
+[33ma6c837d[m feat(docker): init docker-compose
+[33m7ec21ea[m feat(docker): init dockerignore
+[33m2da3b2f[m feat(tests): init
+[33mee7b2a8[m feat(app): init
+[33m3914039[m feat(caddy): init
+[33m3683a38[m fix(docs): link to the guide instead of explaining deployment environments
+[33m5afa72e[m feat(docs): explain env variables and secrets
+[33m70909e2[m feat(docs): add section about gitignore
+[33m651531a[m feat(git): add gitignore
+[33mb9c9405[m feat(env): init
+[33m4c296c0[m fix(docs): extend toc docs - explain how to skip sections
+[33m2f17dee[m fix(docs): update task titles
+[33m555b865[m fix(docs): remove task 0 because it's unnecessary and it's available in the lab 2
+[33mc1df8a8[m fix(docs): move the git section to a dedicated file in the appendix
+[33m726c453[m fix(docs): update tasks
+[33mde32cb0[m feat(docs): add contributing
+[33m8c21c78[m fix(markdownlint): allow different code blocks formatting
+[33m3da296d[m fix(docs): improve the look of "run using the command palette" instructions
+[33md9d8fd0[m fix(docs): reference
+[33m4014297[m fix(docs): specify cloned repo
+[33m26c280e[m fix(docs): make title more logical
+[33m271a9c3[m fix(docs): improve term
+[33m4cd94a2[m fix(docs): replace "approach" with shorter "method"
+[33m326b945[m fix(docs): use "following approaches" more consistently
+[33m06d6115[m fix(docs): time estimate for setup
+[33m659d3d4[m fix(docs): update the learning outcomes
+[33m493f99d[m feat(docs): add mocks of docs
+[33m5914f12[m fix(docs): remove the redundant lab overview - the overview is given in the lab story
+[33mc8cbd46[m fix(docs): simplify wording
+[33mc1bcb14[m feat(docs): add lab story
+[33mfd95b3b[m fix(docs): move and update the lab overview
+[33m8984a09[m fix(docs): update lab title
+[33m39e1bda[m fix(docs): update the readme intro
+[33m74c7e3f[m feat(docs): add toc
+[33ma18ce7c[m fix(docs): update lab title
+[33md557a72[m Merge pull request #322 from inno-se-toolkit/improve-lab
+[33m27a2c3a[m fix(docs): update toc
+[33m554b70b[m fix(docs): drop the redundant section
+[33m9a0f4a5[m fix(docs): move practices from tasks overview to learning outcomes
+[33mc098ef2[m fix(docs): clarify partner instructions and leave them only in the setup
+[33mdbb892b[m Merge pull request #320 from inno-se-toolkit/improve-lab
+[33m4a46829[m fix(docs): clarify how to create a PR
+[33m6f1d7a8[m fix(docs): improve task 1 description - provide missing steps - clarify steps - provide instructions in a logical order - update step numbers
+[33m5a68950[m feat(docs): explain how to resolve conflicts using gitlens
+[33m328441e[m feat(docs): document resolving conflicts
+[33m5853777[m feat(docs): document resolving conflicts
+[33m92add37[m fix(docs): update instructions on pulling
+[33m020e3e5[m fix(docs): improve instructions on switching to main
+[33m7835f2b[m fix(docs): emphasize switching to a new branch
+[33m3260064[m fix(docs): show alert earlier
+[33md459fe9[m fix(docs): mention to switch to main
+[33m274f2e4[m fix(docs): link commits to changes
+[33m148ce6b[m feat(docs): mention to edit files
+[33mc272a46[m fix(docs): remove unnecessary nesting
+[33maa9c85f[m fix(docs): link to instructions and explain how they should change
+[33mc1658d8[m fix(docs): explain what the username is
+[33m148e45f[m fix(docs): better align the description with the file meaning
+[33ma3d898a[m fix(docs): refer to the workflow
+[33m13597fd[m fix(docs): simplify the section title
+[33mdb7ad44[m fix(docs): replace "console" with "terminal" to improve hints
+[33m87f9347[m fix(docs): simplify instructions for running using the terminal
+[33m9c200ae[m feat(docs): add toc
+[33mc5ba18c[m fix(docs): improve approaches formatting
+[33mcaa64c7[m fix(docs): improve wording when referring to approaches
+[33m1b1c56a[m fix(docs): use 1. 2. ... in ordered lists
+[33m3c76396[m fix(docs): wording
+[33m9c5eb97[m Merge pull request #319 from inno-se-toolkit/improve-lab
+[33m1457c86[m fix(docs): link
+[33m1bf07b4[m fix(github): improve condition wording
+[33m0583fa6[m fix(github): simplify the pr template logic
+[33m01243fb[m fix(docs): be more specific about the issue type
+[33m8ff4559[m feat(github): add bug report template
+[33mf87797c[m fix(docs): alt name
+[33m20e2aec[m feat(docs): add section on customizing the source control
+[33m1acfa0a[m fix(docs): remove old unused images
+[33me31de4a[m fix(docs): move use case about the primary sidebar
+[33m7a305eb[m fix(docs): refer to gitlens docs
+[33m3c2283d[m fix(docs): increase image size
+[33m296f274[m feat(docs): add editor toolbar screenshot
+[33mc567d79[m fix(docs): explain how to open commits on the current branch, view changes, manipulate commits
+[33m6467dc8[m fix(docs): image size
+[33m1ff9508[m fix(docs): update toc
+[33m367703f[m fix(docs): section name
+[33m637aacf[m feat(docs): add actions list
+[33m5014040[m fix(docs): clarify which views
+[33m6d0f36a[m fix(docs): improve title (copy what? text)
+[33m2bb5074[m fix(docs): improve docs on installing extensions - improve structure and wording - add screenshots - update toc
+[33m160af04[m fix(docs): formatting of approaches
+[33m8b4d717[m feat(images): add screenshots
+[33m4c05cc9[m feat(docs): add toc
+[33m33e3809[m fix(docs): improve structure and instructions - add reusable section for opening gitlens - add toc - improve wording
+[33m4447dee[m fix(docs): improve structure - make sequence of steps more explicit - add toc - remove unnecessary prerequisites
+[33mfd14fc1[m fix(docs): move gitlens docs to appendix
+[33m9f9a72b[m fix(docs): move comment
+[33m925c14d[m fix(docs): update toc
+[33m01f5a4b[m fix(docs): mention basic layout
+[33md97b677[m fix(docs): explain how to switch between views
+[33m93a405a[m feat(docs): add status bar screenshots
+[33m41c4b53[m fix(docs): allow to click
+[33mc1cc3c7[m fix(docs): be more honest about the basic layout
+[33m921b19e[m fix(docs): link
+[33m3771c84[m fix(docs): wording
+[33m4d3f238[m fix(docs): simplify run with command palette instructions
+[33ma36a089[m fix(github): make statement less ambiguous
+[33m784f9c8[m fix(docs): separate note from instructions
+[33m91020de[m fix(docs): improve forking instructions - make them more user-friendly
+[33m4627fcd[m fix(github): add check for PR base branch
+[33m649cebb[m feat(docs): link to workspaces docs
+[33m0f411fb[m fix(docs): uncomment schema sources
+[33me77c248[m fix(docs): revise layout sections - explicitly link the video about UI - provide more relevant links
+[33mbce400c[m fix(docs): folders section - fix the link - provide instructions in a list
+[33m7c55b3d[m Merge pull request #318 from inno-se-toolkit/improve-lab
+[33m24d603c[m feat(docs): add instructions on undoing commits
+[33mb478e2b[m fix(docs): mention to click CHANGES
+[33mee9d331[m feat(docs): add section about editor
+[33m3766c96[m fix(docs): update docs on staging/unstaging specific changes - provide a mini-toc - add sections about unstaging - add a separate section about commit
+[33ma288501[m fix(docs): remove unnecessary nesting
+[33m8be7be4[m fix(docs): convert section to a quote
+[33ma55fd0b[m fix(docs): wording
+[33mfcac3f5[m fix(docs): wording
+[33m5a98426[m feat(docs): add toc
+[33m0228179[m fix(docs): improve starship docs - explain what shell prompt is - explicitly list steps
+[33m8958049[m fix(docs): rewrite gitlens instructions - make two sections for the current branch and remotes - add details - update mini-toc - mention to open VS Code
+[33m042dd6c[m feat(docs): add toc
+[33maeceaf1[m fix(docs): typo
+[33md860b04[m fix(docs): title
+[33m762d303[m fix(docs): explicitly write approaches
+[33m0b30c5a[m fix(docs): extend the primary sidebar description
+[33ma7e9808[m fix(docs): improve the workspace settings section - explain what they are - use a better title for a section about changing settings
+[33m7196d81[m fix(docs): improve basic layout docs - explain what basic layout is - move docs to before the image
+[33ma1d20de[m fix(docs): explain the primary side bar usecase better
+[33m1e50d8b[m fix(docs): add missing step
+[33mf0d6d40[m fix(docs): improve wording
+[33mb5cd7a2[m feat(docs): add primary sidebar section
+[33m0b1e7eb[m fix(docs): heading
+[33m2e5bf55[m fix(docs): improve section on opening README.md preview - split into two sections - Improve wording - move the note about Markdown to a separate section
+[33m77b378f[m fix(docs): provide a link to README.md
+[33md5cb943[m fix(docs): split fork instructions
+[33mc555838[m feat(docs): add note about Markdown
+[33m3e4b28f[m fix(docs): increate font size
+[33m30e9248[m feat(docs): mention to reload VS Code
+[33m1ead0b0[m fix(docs): explain how to open VS Code in the directory
+[33mc40f3d6[m fix(docs): use an ordered list
+[33m5017863[m fix(docs): split steps
+[33md5693fd[m fix(docs): explain how to configure git inside VS Code
+[33m8f0cbec[m fix(docs): improve headings format and tell to create them, then list
+[33m0f9c6be[m fix(docs): explain how to see all branches
+[33mc7a707c[m fix(docs): provide an ordered list of steps before the steps
+[33m41c506e[m fix(docs): improve the section on issue labels - provide motivation at the beginning - provide sections for steps - mention all steps before their sections
+[33m16f7b0d[m fix(docs): clarify what starship does
+[33me635d3d[m fix(docs): improve headings - write in a similar way as other headings
+[33m8159df6[m fix(docs): rewrite task - provide details about each section - don't use monospace headings
+[33m95ebd3c[m fix(docs): mention git workflow
+[33m3914ae5[m fix(docs): remove unnecessary nesting
+[33m6a489d5[m fix(docs): add section on issues
+[33m60e0de9[m fix(docs): clarify how to set up a fork
+[33m0b9a85b[m fix(docs): clarify which skills
+[33m8b8409c[m fix(docs): mention the doc title
+[33m5a66dd2[m fix(docs): wording
+[33ma046cf1[m fix(docs): provide step 0
+[33mefbb32f[m fix(docs): get rid of unnecessary nesting of sections
+[33ma5033d7[m fix(docs): reduce the heading levels
+[33md7669af[m fix(docs): provide subsections for sub-steps
+[33m4a02dd2[m feat(docs): mention to follow the git workflow
+[33m99840e2[m fix(docs): clarify about the relative paths
+[33m6dff011[m fix(docs): remove extra heading
+[33mf6e6405[m fix(docs): make command palette instructions DRY
+[33m84a31eb[m fix(docs): link to section
+[33m537b316[m fix(docs): wording
+[33m64517a3[m fix(docs): use an ordered list
+[33m63a73d7[m fix(docs): formatting
+[33m8400063[m fix(docs): explain commits
+[33m9204f87[m fix(docs): wording
+[33mb30f1ef[m fix(docs): explain how to clone and open a repo in detail
+[33m0d21b76[m fix(docs): use an ordered list
+[33m17d3172[m feat(docs): add toc
+[33m6bf1d36[m fix(docs): create a branch - provide details - provide context
+[33m54e9132[m fix(docs): make focus on creating an issue not the issue form
+[33m3803ab1[m fix(docs): show where to write the name
+[33m8cef888[m fix(docs): simplify the replacement instructions
+[33mb01ad81[m fix(docs): rename section to clarify intention
+[33mf3dbe65[m fix(docs): refer to the docs regarding recommended extensions
+[33m765e8de[m fix(docs): mention github
+[33m0b37f33[m fix(github): improve wording
+[33m4e72c92[m fix(docs): split instruction into steps
+[33m8212579[m fix(docs): command palette instructions
+[33m8544090[m fix(docs): missing article
+[33mbe1d016[m fix(docs): explain examples better
+[33mf7bc23d[m fix(docs): clarify the file w.r.t. which to write paths
+[33m8e46453[m feat(docs): add tip on using auto-complete
+[33m65591f5[m feat(docs): provide examples with replaced username
+[33mc776597[m fix(docs): generalize pr title instructions
+[33m23dcc84[m feat(docs): provide example
+[33mc53e315[m fix(docs): clarify git config instructions - they contain angle brackets <> and confuse students
+[33m9ace0d5[m fix(docs): add note about where extensions are located
+[33mb6c9732[m fix(docs): clarify instructions on installing extensions
+[33m39d80fb[m fix(docs): instructions about running terminal commands
+[33m4020c8c[m Merge pull request #228 from inno-se-toolkit/improve-lab
+[33m543f403[m fix(docs): clarify collaborator instructions - explain that collaborator shouldn't be able to edit settings - don't use an ordered list because the instructions are mixed with notes
+[33m668c87d[m fix(docs): mention to read Git workflow
+[33mcf01d74[m fix(docs): alert formatting
+[33m2819a4c[m fix(github): clarify that message  should be written under the comment
+[33md87ee42[m fix(docs): clarify that the partner should create their own repo.
+[33m1b49913[m fix(docs): provide link to docs on forking
+[33meacaac3[m fix(docs): indices
+[33m861bb3d[m Merge pull request #224 from inno-se-toolkit/improve-lab
+[33m7d69a23[m fix(docs): clarify approaches to open markdown preview
+[33m72eabc6[m fix(docs): use cusom layout schema
+[33me5790b2[m feat(docs): add custom ui layout schema
+[33mabbe5c5[m fix(docs): clarify what to do next
+[33m512864a[m fix(docs): mention to replace the template value
+[33mab3ed25[m fix(docs): clarify instructions on opening the repo
+[33m3b80890[m fix(docs): improve git instructions - format template values like  in other places - explain to replace values
+[33m3b79f49[m Merge pull request #132 from inno-se-toolkit/improve-lab
+[33mb766a6e[m fix(docs): instructions on deleting branches
+[33m8e1e48c[m fix(vscode): use autosave after delay
+[33ma6bf410[m fix(docs): extend motivation for Git and GitHub
+[33mc59417c[m fix(docs): remove disclaimer
+[33mae59cc8[m fix(docs): improve the visualization - mention that main is base - mention to link issue
+[33m844a110[m fix(docs): provide context for instructions
+[33m37e17c8[m fix(docs): instructions on PR - simplify structure and provide more context in approaches - fix instruction on merging - no need to mention main - update ToC
+[33m12c0c23[m fix(docs): name
+[33md5cd484[m fix(docs): clarify instructions - split compound step into separate steps
+[33me90ad2b[m fix(docs): clarify the position of status bar
+[33m4ae5455[m fix(docs): wording, names, and missing links
+[33m970d6f0[m fix(docs): instructions on commits
+[33m03c3ba6[m fix(docs): paths to files and images
+[33mbd25f6f[m fix(markdownlint): allow consequent separate alerts
+[33mea8fea2[m fix(docs): simplify rules and example for paths containing a space
+[33mc708cc1[m fix(docs): clarify what PRs mean
+[33md4be275[m Merge pull request #129 from inno-se-toolkit/improve-lab
+[33mcaa8735[m fix(docs): make protecting main an optional step
+[33m335de5a[m fix(docs): move instructions on creating a PR to the git workflow
+[33mbd8e257[m Merge pull request #128 from inno-se-toolkit/improve-lab
+[33m2f9c3df[m fix(docs): instructions on creating a pr
+[33m515e0ce[m fix(docs): use single quotes to handle spaces
+[33m63b5ba4[m fix(docs): formatting
+[33m4075920[m Merge pull request #125 from inno-se-toolkit/improve-lab
+[33m7d21a0f[m fix(docs): explain improve-lab presence
+[33m028cc4a[m feat(docs): provide workflow visualization
+[33me4d3a5b[m fix(docs): move arrow
+[33m2630a07[m feat(docs): add visualization of the git workflow
+[33m836cbc0[m Merge pull request #62 from inno-se-toolkit/improve-lab
+[33mbd8696c[m feat(docs): explain how to refer to a file via @
+[33m7223d76[m fix(docs): disable auto-generated toc
+[33m2e4577e[m feat(docs): add learning advice to the readme
+[33me4ca1f0[m fix(docs): clarify the meaning of repo
+[33ma1e4e88[m fix(docs): title
+[33m20b64ad[m fix(docs): formatting
+[33m55977c7[m Merge pull request #26 from inno-se-toolkit/fix-handle-forks
+[33mf66d954[m fix(github): update permissions
+[33m1caaeb6[m Merge pull request #25 from inno-se-toolkit/improve-lab-1
+[33mecb2f32[m fix(docs): refer to the editor toolbar
+[33m1295409[m fix(docs): refer to the editor toolbar section
+[33m3fdd5a1[m feat(docs): editor toolbar section
+[33mc4e5ee7[m fix(docs): improve shortcuts alert - add link to the section - add link to the keyboard shortcuts reference
+[33m866c8c6[m feat(docs): add toc
+[33ma8bf7c7[m fix(docs): account for the case when there's a button to compare and pull request
+[33mfdeae55[m fix(docs): remind to change the workspace settings
+[33m4923a80[m fix(docs): explore vs code after opening the directory
+[33mb29d7ee[m feat(images): add vs code layout image with more elements
+[33md577b74[m fix(docs): provide an alternative UI image
+[33meb35880[m fix(docs): improve workspace settings section - rename section - provide a path to the settings file - explain that the settings can be changed - provide link to synchronization settings
+[33mca63cf9[m fix(docs): provide missing steps on creating a branch
+[33m23c5a65[m chore(docs): update toc
+[33md7d6d14[m fix(docs): add missing article
+[33m777e103[m fix(docs): clarify the pull instructions - write instructions for the terminal and gitlens in separate sections - add steps
+[33macf81ab[m feat(docs): provide outline
+[33m3acdb01[m fix(docs): mention to click the icon
+[33m45fde69[m feat(docs): explain how to push more commits
+[33m713c49a[m fix(docs): provide examples on the next line - don't stretch the code block horizontally
+[33mda646a6[m fix(docs): use more scoped titles
+[33m513de2e[m feat(docs): clarify that the instructions are for publishing a branch
+[33m0939b09[m fix(docs): formatting - don't refer to any workflow in particular
+[33mf0b79f4[m fix(docs): relative links
+[33m8f309c9[m fix(docs): links to git workflow
+[33mcce2de6[m refactor(docs): move git workflow doc
+[33mfdf7247[m fix(docs): use a better name
+[33ma7e359b[m fix(docs): provide a link to docs on approving a PR
+[33mba21a09[m Merge pull request #24 from inno-se-toolkit/improve-lab-3
+[33m1892d1c[m fix(docs): use more precise links
+[33m0b373da[m fix(docs): use more consistent section names
+[33m558ff88[m fix(docs): improve procedure - split into sections - provide missing sections at the end
+[33m7534438[m fix(vscode): don't scroll markdown editor or markdown synchronously
+[33m1f39379[m fix(docs): make vs code docs more structured
+[33mb999a47[m fix(docs): move instructions about recommended extensions
+[33m6e2d8cc[m fix(docs): formatting
+[33m6337b5e[m feat(docs): explain how to paste and run commands in the terminal
+[33m39b4dac[m feat(docs): alert about shortcuts
+[33m7729156[m Merge pull request #23 from inno-se-toolkit/improve-lab-01-v2
+[33m34eb235[m fix(docs): remove tutorial link
+[33mb78c610[m fix(docs): pr process
+[33mf01014e[m fix(docs): wording
+[33m1149c7e[m Merge pull request #22 from inno-se-toolkit/improve-lab-01-v2
+[33m1e60213[m feat(docs): explain how to copy inside the terminal
+[33m83b34aa[m fix(docs): key names
+[33m58449a9[m fix(docs): formatting
+[33mb411460[m feat(docs): recommend to try open folders
+[33m61fc75c[m feat(vscode): add sidebar setting
+[33m7c2441d[m feat(docs): provide a section about docs
+[33m947f11a[m fix(docs): provide docs in a more logical order
+[33m1687a2d[m fix(docs): remove indices where they're unnecessary
+[33mfa2c6dc[m refactor(docs): use `Git` and `Git workflow` consistently
+[33m6a631d6[m fix(docs): mention to close the PR
+[33mdb2d9ce[m fix(docs): add missing steps and use an ordered list for instructions
+[33maab7dea[m fix(docs): provide commands for macos
+[33mee9b40c[m fix(docs): provide useful shortcuts
+[33m0f48ed4[m fix(docs): improve command palette docs - explain separately how to open the palette - explain how to open a file using the comman palette
+[33m92ab8e8[m fix(docs): improve vs code instructions - explain why vs code - refer to the existing docs on vs code
+[33mf9b62a0[m fix(docs): improve section about extensions - rename - provide link to vs code marketplace
+[33m54374cc[m feat(docs): explain how to close source control
+[33ma9563cc[m feat(docs): explain how to close the terminal
+[33m763d23a[m fix(docs): use an ordered list for instructions
+[33mbdf80c4[m fix(docs): refer to source control
+[33mb183712[m fix(docs): reformat instructions for resolving a merge conflict
+[33m6bad582[m feat(docs): add instructions for selective commits
+[33m671de9f[m fix(docs): use steps for running command palette commands consistenty
+[33m783e401[m fix(docs): clarify the instructions for the command palette
+[33md847a9f[m fix(docs): link
+[33mb1862c1[m chore(files): remove unnecessary files
+[33mbbc873b[m fix(docs): provide macOS command
+[33ma1f2eef[m fix(docs): clarify quality of job postings
+[33m3937913[m fix(docs): improve instructions - provide instructions for installing the recommended extensions - mention icons with their names, not just names - provide missing checkboxes
+[33m8c0480f[m fix(docs): write keyboard shortcuts compactly
+[33m6d18607[m chore(diagrams): export again
+[33mb897d0c[m refactor(diagrams): rename files
+[33m3b47ecb[m fix(diagrams): normalize diagram names
+[33m57b7b7b[m fix(docs): remove reviewer checklists
+[33mec0f4a3[m fix(docs): prioritize optional improvements better
+[33md8f58c3[m fix(docs): improve required task 1 - simplify the sequence diagram task - remove reviewer checklist
+[33me706548[m fix(docs): improve required task 0 - improve wording - use <your username> consistently - remove reviewer checklist
+[33ma4497a3[m fix(docs): improve git workflow - change title to mention git workflow (a more specific name) - fix typos - mention acceptance criteria instead of the reviewer checklist
+[33me624a99[m fix(github): simplify pr template - require just the summary - allow to link issues there - improve wording for a checklist item
+[33me3ab9d5[m feat(docs): provide instructions for gitlens on how to delete a branch
+[33m5ea2048[m fix(docs): improve vs code docs - provide image and docs link in the basic layout section - create separate sections for activity bar and status bar - clarify what's in the status bar
+[33m3882155[m fix(docs): don't use a heading
+[33m3bfa8b7[m fix(docs): improve task 1 - provide a more realistic context - use two branches - add instructions for gitlens - provide links to the contributors file - update AC - remove reviewer's checklist
+[33mc688df8[m fix(docs): outcomes
+[33maaf0d00[m fix(docs): explain how to open source control
+[33m8cdcd87[m fix(docs): improve content, formatting, structure
+[33m7fe5ddd[m fix(docs): improve formatting, wording, and structure
+[33mff51986[m fix(docs): improve instructions
+[33meb5b6ce[m docs(setup): move git videos to readme, add VS Code link
+[33mc4fde52[m docs(readme): consolidate git resources into Additional Resources section
+[33m8433bd3[m docs(setup): add explanations for optional enhancements
+[33m5e08304[m docs: move optional items to end of setup, add VS Code link to homework
+[33m1b3605f[m docs(readme): move time estimates inline with task titles
+[33md39827a[m docs(readme): remove repo structure section
+[33mcc7b5d3[m docs(readme): improve structure with engaging intro and clearer overview
+[33mf928429[m docs(optional): simplify merge conflict resolution task
+[33mc6f30ed[m docs(procedure): require at least one comment even if all is good
+[33m4a97972[m docs: simplify commit guidance and focus PR reviews on checklists
+[33m9267761[m docs(setup): add pair work explanation and actionable VS Code steps
+[33mb5f583e[m docs: add reviewer checklists to all required tasks
+[33m218c3fa[m docs: add pair work format and different products requirement
+[33m6218f10[m feat: add Task 0 to practice git workflow
+[33m7313979[m Merge pull request #20 from inno-se-toolkit/fix-structure-and-wording
+[33mf43a47e[m fix(docs): improve wording and fix typos
+[33md4e10f1[m fix(docs): provide links to command palette section
+[33m94b08f3[m fix(docs): move vs code docs to appendix
+[33mdba0be0[m fix(docs): rename the procedure to be less specific
+[33m80e78a2[m fix(docs): time estimate
+[33m212fd53[m fix(docs): format optional tasks like required tasks
+[33m9d1be3e[m fix(docs): clarify the source of text
+[33m0e3abca[m fix(docs): time estimates - increase heading level - clarify which tasks estimates are provided for
+[33mc414393[m fix(docs): separate "assumptions" and "open questions" and update examples
+[33m01691ea[m fix(docs): grammar
+[33mad9c321[m feat(docs): add acceptance criteria
+[33m29b85dc[m fix(docs): remove remaining checkboxes
+[33ma48744c[m fix(docs): improve commits docs - explicitly suggest to read a tutorial on git commit - show approach with terminal before the approach with VS Code
+[33m1f7c750[m fix(docs): make git exercises optional
+[33ma9b2175[m fix(github): don't require to provide acceptance criteria
+[33m17e7945[m refactor(github): use a multi-line string
+[33m8a6efdb[m fix(docs): focus on checking work against acceptance criteria
+[33mc84ec31[m fix(docs): add missing link
+[33mcd6170f[m fix(docs): clarify which branch to delete
+[33mf2f8bcd[m fix(docs): improve commits instructions - don't require conventional commits - add details about staging changes
+[33m10cb5db[m refactor(docs): move sppoiler above task
+[33m8c84ce1[m fix(docs): remove unrelated questions
+[33me7037bb[m fix(vscode): don't include the top-level heading into ToC
+[33m352333a[m fix(readme): rewrite - restructure - improve wording - update ToC
+[33m14bf79b[m fix(docs): local paths - don't prefix relative paths with ./ - assume that each relative path starts at the repo root - provide link to the corresponding file where appropriate
+[33m6d7821f[m fix(docs): provide details about the new action - specify that there should be two checks (linter, links)
+[33ma48d71c[m fix(docs): address linter warnings
+[33m787b9a4[m feat(markdownlint): add rule to get no warnings for the PR template
+[33m3c2db21[m fix(docs): address linter comments
+[33m84c55c8[m refactor(github): rename workflow file
+[33m97c5e74[m fix(docs): links
+[33m9ee5383[m fix(docs): update warning text
+[33m97c414e[m refactor(docs): split appendix
+[33mc8ec070[m refactor(docs): move coding aget setup to a separate section
+[33m403ba7b[m feat(docs): mention starship
+[33ma952bbf[m fix(docs): wording
+[33mb8ea5d3[m fix(docs): provide more detailed instructions
+[33m532a0e8[m fix(docs): add detailed instructions
+[33m6475ae3[m fix(docs): issue titles
+[33m65f1e27[m fix(docs): improve instructions - mention SMART - use imperative mood
+[33m8789bed[m fix(docs): remove checkboxes in optional tasks
+[33m3fad4d9[m fix(docs): improve instructions - improve wording - suggest to use the built-in feature (generated release notes) - finish instructions
+[33m0f49f4b[m fix(docs): improve task names - use imperative form
+[33me7c3fb5[m fix(docs): issue title
+[33m1502e7e[m refactor(docs): rewrite task 3 like task 1
+[33mf3ed6ac[m refactor(docs): rewrite task 2 like task 1
+[33m7a42a37[m refactor(docs): improve structure - group steps into sections - get rid of checkboxes - use section names as headings
+[33m044c584[m fix(docs): make indented alerts look prettier on GitHub
+[33m423dc1f[m feat(docs): mention to find a partner
+[33m3523f07[m fix(docs): improve wording
+[33mcc3442a[m feat(docs): add vs code ui image
+[33m9695120[m fix(docs): improve VS Code section - make it a separate section - add VS Code UI image - hide docs about settings in the spoiler
+[33md3aaeef[m fix(docs): improve wording
+[33m24458f9[m feat(docs): mention icepanel
+[33m3970db2[m fix(readme): link
+[33m5852502[m refactor(docs): move appendix
+[33m6595b99[m refactor(readme): move each significant section to its own file
+[33mb56f5c0[m Merge pull request #18 from inno-se-toolkit/explain-coding-agents-setup
+[33md0a253e[m refactor(readme): move coding agents instructions to the appendix
+[33m175d4da[m fix(readme): provide instructions for Copilot Chat
+[33md478f40[m fix(vscode): use Copilot Chat
+[33mc5ac5b5[m feat(vscode): recommend qwen extension
+[33m9ea6003[m feat(vscode): recommend extension for YAML support
+[33m2b7548f[m fix(readme): clarify how to use the Command Palette
+[33m3981fd3[m Merge pull request #14 from inno-se-toolkit/close-prs-from-forks
+[33m13db72d[m Merge branch 'main' into close-prs-from-forks
+[33mb06ef73[m Merge pull request #13 from inno-se-toolkit/polish-lab
+[33m3923688[m Merge pull request #15 from inno-se-toolkit/improve-lab
+[33m9d1f1ee[m fix(readme): link
+[33m51c18a7[m fix(readme): provide instructions for Roo Code instead of Kilo Code because Kilo Code doesn't work properly
+[33md63cba4[m fix(vscode): recommend to install Roo Code because Kilo Code doesn't work properly at the moment
+[33m861c7f3[m docs(readme): simplify architecture examples for freshmen
+[33m4542c56[m fix(readme): clarify what to do in the review
+[33m60a699d[m fix(github): update the PR template - make all headings same level - add a section for linked issues - explain what to do with the checklist
+[33m0c96974[m feat(github): add checkbox that the PR is to the main branch
+[33mab5b447[m feat(ci): close PRs from forks
+[33m7e66c96[m fix(autochecker): rename Knowledge Gaps to Assumptions and Open Questions
+[33m737bc86[m docs(readme): clarify Knowledge Gaps task
+[33m98f08d7[m docs(readme): improve flow for students
+[33md2446c9[m Merge pull request #10 from inno-se-toolkit/improve-lab
+[33mcfaf7e5[m fix(readme): add question about llms
+[33m46a6729[m fix(readme): make skimming vs code docs an optional task
+[33m6b03f6e[m fix(vscode): use the up-to-date version of the extension
+[33m05136f3[m fix(readme): remove unnecessary todo
+[33m5cd4416[m feat(readme): add ToC
+[33me5b6d87[m feat(readme): add note about diagrams
+[33m2e30da7[m fix(readme): remove unnecessary todos
+[33m7aec631[m fix(readme): product name
+[33m93565b8[m fix(readme): update section about architecture visualization
+[33mad71ca3[m chore(diagrams): re-generate
+[33m4e3d549[m feat(diagrams): add sequence diagram for wildberries
+[33mbded590[m feat(diagrams): add deployment diagram for wildberries
+[33m9cf0911[m feat(diagrams): add component diagram for wildberries
+[33m7844733[m fix(diagrams): rewrite in the style of the telegram sequence diagram
+[33m4f373c0[m fix(diagrams): ramcloud was discontinued
+[33m1cf9ab5[m feat(diagrams): add sequence diagram for telegram
+[33m4daf745[m fix(diagrams): web version names
+[33m45aa63c[m feat(diagrams): add deployment diagram for telegram
+[33m4323f8f[m feat(diagrams): add component diagram for telegram
+[33m561b789[m feat(readme): mention appendix
+[33m0b37d05[m chore(diagrams): re-generate
+[33m98f4031[m refactor(diagrams): rename uber -> yandex go
+[33md0c4231[m fix(diagrams): rewrite for yandex go
+[33m86422ed[m feat(readme): clarify how to force formatting
+[33m0736766[m feat(readme): add link to keyboard shortcuts docs
+[33m7e5fcae[m feat(vscode): configure the default formatter for markdown
+[33mb620a7a[m feat(vscode): add setting to disable copilot and other ai features
+[33m4fab3dd[m fix(ta): iterate - elaborate on the process - split checklist into checks by TA and automation - add checks
+[33m93a207a[m fix(readme): align wording with the task
+[33mf0cfa23[m refactor(readme): formatting
+[33mc2998d3[m fix(readme): extend reflection tasks a bit
+[33m1848649[m fix(readme): make the transition components -> roles -> responsibilities -> skills more pronounced
+[33m928f428[m fix(readme): provide a code block
+[33m8463e8b[m fi(readme): extend homework
+[33m29d7f8f[m fix(readme): improve optional tasks - fix titles to use numbers - move completion checks to the TA doc - reformulate task 4 to focus on personal development strategy
+[33m0b119ef[m fix(readme): typo
+[33m74108d4[m fix(readme): clarify which skills are expected
+[33m0d283b7[m fix(readme): don't require duplicate info (company name)
+[33mc1bb048[m fix(readme): rename "tasks" -> "required tasks"
+[33m14f556f[m fix(readme): improve wording
+[33m2aeb1be[m fix(readme): use separate sections for tasks, optional tasks, and homework
+[33m861955f[m fix(readme): remove the agent task to discourage delegation of all work to an agent
+[33m4ae1254[m fix(readme): make vs code docs more discoverable
+[33mf297da3[m fix(readme): clarify that the fork must be public
+[33m1fb415d[m fix(readme): improve wording
+[33m93bf132[m feat(readme): provide a warning about the architecture
+[33mba072b2[m fix(readme): remove the architecture task because it has many new concepts that may be hard to understand
+[33m9b04283[m fix(readme): typo
+[33m0d6c96f[m add extra tasks from codex
+[33me0672b7[m move appendix to a separate file
+[33m0fd9c15[m fix(readme): add checkboxes
+[33mb32ea6d[m update core lab tasks
+[33m2bfe129[m fix(readme): move info about architectural views and visualization to the appendix
+[33mad27231[m refactor(readme): move the architecture visualization section to the appendix
+[33m93307f7[m fix(readme): improve wording
+[33m547fb16[m refactor(diagrams): store diagrams in a product's directory
+[33m64fa57b[m feat(vscode): add automation settings
+[33mb55079c[m update readme
+[33meb4ae3e[m feat(diagrams): render examples
+[33m1878a82[m fix(readme): add more file paths
+[33mafd6828[m fix(github): remove unused issue form
+[33m3e0d1bd[m fix(readme): don't provide irrelevant links
+[33m67eaab4[m fix(readme): clarify how to see details in spoilers
+[33m7279fcc[m feat(readme): add links to git tutorials
+[33m140ae4e[m fix(github): don't mention N/A things in the PR template
+[33m011129d[m fix(readme): add link
+[33m88099f7[m Merge branch 'main' into improve-lab
+[33md4f2d13[m feat(readme): add todo
+[33m9e5a29f[m fix(readme): typo
+[33m02ca9a0[m feat(readme): mention the draw.io diagram example
+[33md6aefa5[m feat(diagrams): add draw.io diagram example
+[33mca181ed[m fix(readme): make the agent setup optional
+[33m2d6a634[m fix(vscode): improve recommended extensions
+[33m2abadd4[m fix(readme): provide a link to gitlens features docs
+[33m68a423f[m feat(markdownlint): add config
+[33m904f198[m fix(readme): link
+[33mee77e0f[m fix(readme): improve wording and formatting
+[33mdf173e9[m fix(readme): improve lab setup instructions
+[33mc768185[m fix(readme): step numbers
+[33m381ee6a[m refactor(readme): format
+[33m6fe340e[m update readme and extensions
+[33m1f2b657[m fix(readme): better align with the github flow
+[33mdf0d89a[m feat(readme): mention github flow
+[33md95103e[m update readme and extensions
+[33m0e74137[m Merge pull request #4 from deemp:main
+[33me8d74af[m Merge remote-tracking branch 'origin/main' into deemp-main
+[33m01789bc[m Merge pull request #9 from nurlingo:main
+[33mdb49c20[m Merge branch 'inno-pre-swp:main' into main
+[33mac962d0[m Update README.md
+[33m5ef08b2[m Update README.md
+[33m1116b40[m refactor(ta): rename file
+[33m4dcdaf4[m fix(ta): improve instructions and structure
+[33mcf2439e[m feat(readme): clarify which tasks are non-optional
+[33m27d0eb4[m refactor(readme): use monospace for button and term names
+[33m7ba6e60[m feat(readme): mention to install docker
+[33me51b443[m refactor(readme): use monospace to highlight plantuml
+[33m8a9b7f4[m feat(readme): add alert explaining the goal of the architecture visualization task
+[33m9b2e051[m fix(readme): mention what should be in the section
+[33m89bfc25[m fix(readme): replace "module" with "component" to use C4 terminology
+[33mde615a9[m fix(readme): don't mention abbreviation
+[33m1f67e8a[m refactor(readme): move important parts higher
+[33mdc394b9[m fix (readme): remove repeated information
+[33m6be8337[m fix(readme): mention where extensions are listed
+[33mfd18cc8[m fix(readme): mention to set up Kilo Code
+[33mbac7763[m fix(readme): require VS Code usage
+[33m14289a5[m feat(readme): mention auto save and format on save
+[33ma6e0608[m fix(vscode): remove the conventional-commits extension because it doesn't support multi-line extended descriptions
+[33md9b0948[m fix(readme): provide stretch tasks in separate sections
+[33m70eb34c[m fix(readme): don't repeat the process details in tasks
+[33m0d0e40e[m fix(readme): improve the main tasks steps
+[33mb0070bf[m fix(readme): improve the stretch tasks
+[33md39bd62[m fix(readme): improve instructions - mention that a PR should mention an issue - reuse instructions
+[33m699281b[m fix(readme): update task 3
+[33mfb0dd67[m fix(readme): clarify the PR review process
+[33m73479c6[m refactor(readme): move the alert higher to provide additional guidance timely
+[33m819efcb[m fix(readme): specify relative paths to docs files
+[33md0d5aeb[m fix(readme): improve the task 2 description
+[33mc2b93cb[m refactor(diagrams): use snake case and more descriptive names for variables
+[33m862c09a[m fix(diagrams): show where things are deployed
+[33mb78fcdf[m fix(diagrams): use lollipop connections for interfaces
+[33m1ba4213[m fix(diagrams): decide on the stack
+[33m7bc6a9d[m Merge pull request #2 from nurlingo/main
+[33m84bddf9[m Update README.md
+[33m927570a[m fix(readme): improve structure and wording
+[33m1cb78d4[m feat(docs): add diagram examples
+[33m339d929[m feat(vscode): add settings for plantuml
+[33md44d71d[m fix(readme): improve task 1 description
+[33m47ff0d4[m fix(readme): use an unordered list because options don't have indices
+[33mcfaab41[m feat(readme): mention what to read about when installing VS Code
+[33mc3d758e[m fix(readme): remove the section that mostly duplicates the previous one
+[33m1c3f2ea[m fix(readme): add acceptance criteria and clarify instructions
+[33m50c8366[m feat(vscode): add more extensions
+[33m91dfff3[m fix(readme): provide more details
+[33m9e1a938[m fix(readme): improve  instructions - mention labels - fix numbering - provide details - improve wording
+[33md3b3912[m fix(github): forbid blank issues
+[33mcb08bd3[m fix(github): improve the issue template
+[33ma030139[m fix(readme): improve wording and add details
+[33mb6ac514[m feat(vscode): add recommended extensions
+[33m1363e07[m refactor(readme): format with markdownlint
+[33mb210f9d[m fix: remove unnecessary file because its content was moved to the README.md
+[33m56ad27d[m Merge pull request #1 from nurlingo/main
+[33ma8f279d[m Update README.md
+[33mb9d007c[m Update README.md
+[33mb3ac769[m Update README.md
+[33m0c684d6[m Update LAB_STORY.md
+[33m3a2d990[m Update README.md
+[33m0d42859[m Update LAB_STORY.md
+[33m9410010[m Update LAB_STORY.md
+[33mae6e2e0[m Update LAB_STORY.md
+[33m637e7b4[m Update LAB_STORY.md
+[33m2235799[m first commit
