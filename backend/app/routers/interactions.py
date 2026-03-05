@@ -16,7 +16,7 @@ def _filter_by_item_id(
 ) -> list[InteractionLog]:
     if item_id is None:
         return interactions
-    return [i for i in interactions if i.learner_id == item_id]
+    return [i for i in interactions if i.item_id == item_id]
 
 
 @router.get("/", response_model=list[InteractionModel])
@@ -41,8 +41,9 @@ async def post_interaction(
             item_id=body.item_id,
             kind=body.kind,
         )
-    except IntegrityError:
+    except IntegrityError as exc:
+        await session.rollback()
         raise HTTPException(
             status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
-            detail="learner_id or item_id does not reference an existing record",
+            detail=str(exc.orig),
         )
